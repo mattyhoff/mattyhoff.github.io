@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&amp;family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=20261211d">
+  <link rel="stylesheet" href="styles.css?v=20261211e">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -42,61 +42,81 @@
 
   <main id="main">
     <div class="page-head">
-      <div class="wrap"><h1>About</h1></div>
+      <div class="wrap">
+        <h1>About Matthew J. Hoffman</h1>
+        <p class="lede">Matthew J. Hoffman is a Professor of Applied Mathematics in the School of Mathematics and Statistics at Rochester Institute of Technology (RIT) in Rochester, New York, where he has been on the faculty since 2011.</p>
+      </div>
     </div>
 
     <div class="wrap page-body">
       <div class="about">
-        <div class="prose">
-          <p>Matthew J. Hoffman is a Professor of Applied Mathematics in the School of
-          Mathematics and Statistics at Rochester Institute of Technology (RIT) in
-          Rochester, New York, where he has been on the faculty since 2011. His research
-          centers on mathematical modeling of the fate and transport of plastic pollution
-          in the Laurentian Great Lakes and the global ocean, including the first
-          full-system estimates of plastic input and floating mass in the Great Lakes.
-          His group also works on data assimilation, lake and ocean hydrodynamics, remote
-          sensing and hyperspectral vehicle tracking, and cardiac electrical dynamics.</p>
-
-          <p>He co-leads the
-          <a href="https://www.rit.edu/plasticsandenvironment/" target="_blank" rel="noopener">RIT Center for
-          Plastics and the Environment</a>. He is also one of the lead scientists on the
-          <a href="https://thepelasticproject.com/" target="_blank" rel="noopener">pELAstic Project</a>, which
-          studies microplastics through whole-lake experiments, and a co-principal investigator
-          of the <a href="https://www.urmc.rochester.edu/environmental-medicine/lake-ontario-microplastics-center"
-          target="_blank" rel="noopener">Lake Ontario Microplastics Center</a>.</p>
-
-          <p>Born and raised in Baltimore, MD, he graduated from Williams College in 2004
-          with a B.A. in Mathematics and Astrophysics, completing a senior honors thesis
-          in quantum mechanics. He received a Ph.D. in Applied Mathematics and Scientific
-          Computation from the University of Maryland, College Park in 2009, focusing on
-          data assimilation and forecasting chaotic dynamical systems, and spent several
-          months working in Brazil at the Center for Weather Forecasts and Climate
-          Research. He then spent two years as a postdoctoral fellow in the Department of
-          Earth and Planetary Sciences at Johns Hopkins University before joining RIT as
-          an Assistant Professor in 2011.</p>
-
-          <p>Outside of work he is an avid sports fan — he played baseball in college and
-          remains a devoted Orioles fan — and enjoys reading, photography, crosswords,
-          and baking. He lives in Brighton, NY with his wife, Caitlin.</p>
-        </div>
-
         <figure>
           <img src="hoffman-portrait-960.jpg"
                srcset="hoffman-portrait-640.jpg 640w, hoffman-portrait-960.jpg 960w, hoffman-portrait-1280.jpg 1280w, hoffman-portrait-1920.jpg 1920w"
                sizes="(max-width: 860px) min(360px, calc(100vw - 40px)), 320px" width="960" height="1074"
                alt="Matthew J. Hoffman, Professor in the School of Mathematics and Statistics at Rochester Institute of Technology">
         </figure>
+
+        <div class="prose">
+          <h2>Research</h2>
+          <p>His research centers on mathematical modeling of the
+          <a class="accent-cyan" href="research.html#plastics">fate and transport of plastic pollution</a>
+          in the Laurentian Great Lakes and the global ocean, including the first
+          full-system estimates of plastic input and floating mass in the Great Lakes.
+          His group also works on <a class="accent-purple" href="research.html#data-assimilation">data assimilation</a>,
+          lake and ocean hydrodynamics, <a class="accent-gold" href="research.html#remote-sensing">remote
+          sensing and hyperspectral vehicle tracking</a>, and cardiac electrical dynamics.</p>
+
+          <p>He co-directs the
+          <a href="https://www.rit.edu/plasticsandenvironment/" target="_blank" rel="noopener">RIT Center for
+          Plastics and the Environment</a>. He is also one of the lead scientists on the
+          <a href="https://thepelasticproject.com/" target="_blank" rel="noopener">pELAstic Project</a>, which
+          studies microplastics through whole-lake experiments, and a co-principal investigator
+          of the <a href="https://www.urmc.rochester.edu/environmental-medicine/lake-ontario-microplastics-center" target="_blank" rel="noopener">Lake
+          Ontario Microplastics Center</a>.</p>
+          <p class="section-links"><a class="more" href="pubs.html">Publications</a><a class="more" href="press.html">Press</a></p>
+
+          <h2>Background</h2>
+          <p>Born and raised in Baltimore, MD, he graduated from Williams College in 2004
+          with a B.A. in Mathematics and Astrophysics, completing a senior honors thesis
+          in quantum mechanics.</p>
+
+          <p>He received a Ph.D. in Applied Mathematics and Scientific
+          Computation from the University of Maryland, College Park in 2009, focusing on
+          data assimilation and forecasting chaotic dynamical systems, and spent several
+          months working in Brazil at the Center for Weather Forecasts and Climate
+          Research. He then spent two years as a postdoctoral fellow in the Department of
+          Earth and Planetary Sciences at Johns Hopkins University before joining RIT as
+          an Assistant Professor in 2011.</p>
+          <p class="section-links"><a class="more" href="docs/mhoffman-cv.pdf" target="_blank" rel="noopener">Full CV (PDF)</a></p>
+
+          <h2>Outside work</h2>
+          <p>Outside of work he is an avid sports fan — he played baseball in college and
+          remains a devoted Orioles fan — and enjoys reading, photography, crosswords,
+          and baking. He lives in Brighton, NY with his wife, Caitlin, and their four kids.</p>
+        </div>
+
+        <section class="about__contact" aria-labelledby="contact">
+          <h2 id="contact">Contact</h2>
+          <dl class="contact">
+            <dt>Email</dt><dd class="with-hint"><a href="mailto:mjhsma@rit.edu">mjhsma@rit.edu</a> <span class="hint">Media inquiries welcome</span></dd>
+            <dt>Phone</dt><dd>(585) 475-4209</dd>
+            <dt>Office</dt><dd>2302 Gosnell Hall</dd>
+          </dl>
+        </section>
       </div>
 
-      <h2 class="plain-head" style="margin-top:48px">Profiles</h2>
-      <ul class="profiles">
-        <li><a href="https://orcid.org/0000-0002-9430-005X" target="_blank" rel="me noopener">ORCID: 0000-0002-9430-005X</a></li>
-        <li><a href="https://scholar.google.com/citations?user=64_fAxoAAAAJ" target="_blank" rel="me noopener">Google Scholar</a></li>
-        <li><a href="https://www.linkedin.com/in/matthew-j-hoffman-9585208/" target="_blank" rel="me noopener">LinkedIn</a></li>
-        <li><a href="https://www.rit.edu/directory/mjhsma-matthew-hoffman" target="_blank" rel="me noopener">RIT Directory</a></li>
-        <li><a href="https://www.wikidata.org/wiki/Q102376754" target="_blank" rel="me noopener">Wikidata: Q102376754</a></li>
-        <li><a href="https://theconversation.com/profiles/matthew-j-hoffman-522026" target="_blank" rel="me noopener">The Conversation</a></li>
-      </ul>
+      <section class="about__profiles" aria-labelledby="profiles">
+        <h2 id="profiles">Profiles</h2>
+        <ul class="profiles">
+          <li><a href="https://orcid.org/0000-0002-9430-005X" target="_blank" rel="me noopener"><span>ORCID</span> <small>0000-0002-9430-005X</small></a></li>
+          <li><a href="https://scholar.google.com/citations?user=64_fAxoAAAAJ" target="_blank" rel="me noopener"><span>Google Scholar</span> <small>Citations</small></a></li>
+          <li><a href="https://www.rit.edu/directory/mjhsma-matthew-hoffman" target="_blank" rel="me noopener"><span>RIT Directory</span> <small>Faculty page</small></a></li>
+          <li><a href="https://www.linkedin.com/in/matthew-j-hoffman-9585208/" target="_blank" rel="me noopener"><span>LinkedIn</span></a></li>
+          <li><a href="https://theconversation.com/profiles/matthew-j-hoffman-522026" target="_blank" rel="me noopener"><span>The Conversation</span> <small>Author page</small></a></li>
+          <li><a href="https://www.wikidata.org/wiki/Q102376754" target="_blank" rel="me noopener"><span>Wikidata</span> <small>Q102376754</small></a></li>
+        </ul>
+      </section>
     </div>
   </main>
 
