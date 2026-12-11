@@ -88,17 +88,19 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--ink); tex
 .hero h1 { font-size: clamp(40px, 5vw, 64px); line-height: 1.02; letter-spacing: -.01em; margin-bottom: 22px; }
 .lede { font-size: 21px; line-height: 1.5; max-width: 31em; margin-bottom: 26px; }
 .contact { display: grid; grid-template-columns: auto 1fr; gap: 4px 18px; margin-bottom: 28px; font-variant-numeric: lining-nums; }
-.contact dt, .contact .hint { color: var(--muted); }
+.contact dt { color: var(--muted); }
+.contact .hint { color: var(--text); }
 .contact dd { color: var(--ink); }
 .contact .with-hint { display: flex; flex-wrap: wrap; gap: 0 12px; }
 .hero .actions { gap: 12px 26px; }
 .hero .photo img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center top; border-radius: 12px; display: block; }
 
 .news .wrap { display: grid; grid-template-columns: 220px 1fr; gap: 12px 32px; padding-top: 40px; padding-bottom: 48px; }
-.news h2 { font-size: 28px; line-height: 1.2; }
+.news h2 { font-size: 30px; line-height: 1.2; }
 .news ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 32px; }
-.news .story { font-weight: 500; font-size: 20px; line-height: 1.3; color: var(--ink); }
+.news .headline { font-weight: 500; font-size: 20px; line-height: 1.3; color: var(--ink); }
 .news .source { display: block; font-size: 17px; color: var(--muted); margin-top: 6px; }
+.news .source b { font-weight: 700; color: var(--ink); }
 
 .question h2 { line-height: 1.08; letter-spacing: -.005em; margin-bottom: 22px; }
 .more { font-weight: 700; color: var(--q, var(--accent)); }
@@ -130,15 +132,21 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--ink); tex
 .pair article + article { position: relative; }
 .pair article + article::before { content: ""; position: absolute; left: -29px; top: 0; bottom: 0; border-left: 2px dotted var(--grid); }
 .pair h2 { font-size: clamp(30px, 3vw, 38px); }
-.pair .fig { aspect-ratio: 2 / 1; margin-bottom: 22px; }
-.pair .fig img, .pair .fig svg { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pair .fig { margin-bottom: 22px; }
+.pair .fig img, .pair .fig svg { display: block; width: 100%; height: auto; }
+.pair figcaption { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; font-size: 16px; line-height: 1.4; color: var(--muted); }
+.pair figcaption .cap { flex-basis: 100%; }
+.key { display: inline-flex; align-items: center; gap: 8px; color: var(--text); }
+.key-line { width: 24px; border-top: 2.5px solid #A084D8; }
+.key-line--bold { border-top: 4px solid var(--rit-purple); }
+.key-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--ink); }
 .pair .fig text { font-family: var(--sans); }
 .pair p + p { margin-top: 14px; }
 .all-pubs { padding-top: 40px; padding-bottom: 72px; }
 
 .partners { background: var(--warm); }
 .partners .wrap { padding-top: 48px; padding-bottom: 52px; }
-.partners h2 { font-size: 28px; margin-bottom: 24px; }
+.partners h2 { font-size: 30px; margin-bottom: 24px; }
 .collab { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 28px 56px; }
 .collab a { display: block; }
 .collab img { display: block; height: 50px; width: auto; max-width: 100%; object-fit: contain; filter: grayscale(1); opacity: .8; transition: filter .2s, opacity .2s; }
@@ -278,6 +286,12 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--ink); tex
   .site-nav a::after { inset: -4px -4px -6px; }
   .hero .wrap { grid-template-columns: 1fr; gap: 28px; padding-top: 28px; padding-bottom: 44px; }
   .hero .photo { order: -1; }
+  /* On phones, email comes right after the headline; the lede has no links, so tab order is unchanged. */
+  .hero .wrap > div:first-child { display: flex; flex-direction: column; }
+  .hero h1 { order: 0; }
+  .hero .contact { order: 1; margin-bottom: 20px; }
+  .hero .actions { order: 2; margin-bottom: 28px; }
+  .hero .lede { order: 3; margin-bottom: 0; }
   .hero .photo img { aspect-ratio: 4 / 3; }
   .lede, .prose p { font-size: 19px; }
   .news ul { grid-template-columns: 1fr; }
