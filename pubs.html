@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&amp;family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=20261211c">
+  <link rel="stylesheet" href="styles.css?v=20261211d">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -44,187 +44,577 @@
     <div class="page-head">
       <div class="wrap">
         <h1>Publications</h1>
-        <nav class="jump" aria-label="Publication types"><a class="accent-cyan" href="#journal">Journal papers</a><a class="accent-purple" href="#peer-reviewed-conference">Peer-reviewed conference papers</a><a class="accent-gold" href="#book-chapters">Book chapters</a><a class="accent-green" href="#commentary">Commentary and popular press</a><a class="accent-purple" href="#conference">Conference papers</a></nav>
+        <p class="lede">For plain-language summaries of selected papers, start with the <a href="research.html">Research</a> page. Full records are on <a href="https://scholar.google.com/citations?user=64_fAxoAAAAJ" target="_blank" rel="noopener">Google Scholar</a>, <a href="https://orcid.org/0000-0002-9430-005X" target="_blank" rel="noopener">ORCID</a>, and my <a href="docs/mhoffman-cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>.</p>
+        <div class="jump filter" role="group" aria-label="Show papers by topic" hidden>
+          <button type="button" data-show="all" aria-pressed="true">All papers <span>74</span></button>
+          <button type="button" class="accent-cyan" data-show="plastics" aria-pressed="false">Plastic pollution <span>25</span></button>
+          <button type="button" class="accent-purple" data-show="assimilation" aria-pressed="false">Data assimilation <span>17</span></button>
+          <button type="button" class="accent-gold" data-show="sensing" aria-pressed="false">Remote sensing <span>27</span></button>
+          <button type="button" class="accent-grey" data-show="other" aria-pressed="false">Other <span>5</span></button>
+        </div>
       </div>
     </div>
 
+    <!-- Newest first. To add a paper: put its <li> at the top of that year's list and raise that list's
+         start number by one (a new year gets a new .pub-year block above). Topics: plastics/accent-cyan,
+         assimilation/accent-purple, sensing/accent-gold, other/accent-grey. The script below counts topics. -->
     <div class="wrap page-body">
-
-      <p>Full record:
-        <a href="https://scholar.google.com/citations?user=64_fAxoAAAAJ" target="_blank" rel="noopener">Google Scholar</a> &nbsp;·&nbsp;
-        <a href="https://orcid.org/0000-0002-9430-005X" target="_blank" rel="noopener">ORCID</a> &nbsp;·&nbsp;
-        <a href="docs/mhoffman-cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>
-      </p>
-
-      <!-- ── Journal Papers ── -->
-      <div class="topic-head accent-cyan" id="journal"><h2>Journal papers</h2></div>
-      <ol reversed class="pub-list accent-cyan">
-        <li>Rochman, C. M., <strong>M. J. Hoffman</strong>, et al. (2026). Microplastics Rapidly Sink and Beach in a Whole-Lake Experiment. <em>Environmental Science &amp; Technology</em>. DOI: 10.1021/acs.est.6c09040 [<a href="https://pubs.acs.org/doi/10.1021/acs.est.6c09040" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Marcotte, C. D., <strong>M. J. Hoffman</strong>, F. H. Fenton, and E. M. Cherry (2026). Strongly and weakly coupled data assimilation for reconstruction of three-dimensional synthetic and experimental cardiac electrical excitation states with sparse observations. <em>Chaos</em>, 36 (10), 103120. DOI: 10.1063/5.0335582 [<a href="https://pubs.aip.org/aip/cha/article/36/10/103120/3406398/Strongly-and-weakly-coupled-data-assimilation-for" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li><strong>M. J. Hoffman</strong> and M. H. DiBenedetto (2026). How size-dependent settling can both bias and inform microplastics observations. <em>Environmental Research Communications</em>, 8 (6), 065061. DOI: 10.1088/2515-7620/ae76df [<a href="https://iopscience.iop.org/article/10.1088/2515-7620/ae76df" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Zhu, X., K. L. Law, and <strong>M. J. Hoffman</strong> (2026). Comparison of inventories of plastic in different global marine reservoirs. <em>Environmental Research Letters</em>, 21 (12), 123002. DOI: 10.1088/1748-9326/ae74e5 [<a href="https://iopscience.iop.org/article/10.1088/1748-9326/ae74e5/meta" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Langenfeld, D., C. Veneruzzo, R. N. Cable, K. Wang, C. M. Rochman, M. D. Rennie, <strong>M. J. Hoffman</strong>, D. M. Orihel, J. F. Provencher, S. N. Higgins, and M. J. Paterson (2026). Microplastics with and without chemical additives modestly affected phytoplankton and zooplankton in a large in-lake mesocosm study. <em>Environ Toxicol Chem</em>. DOI: 10.1093/etojnl/vgag125 [<a href="https://academic.oup.com/etc/advance-article-abstract/doi/10.1093/etojnl/vgag125/8703057" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Russell, D., <strong>M. J. Hoffman</strong>, and K. Ide (2026). Sensitivity of circulation, thermal structure, and transient features to surface forcing in a Lake Erie FVCOM model. <em>Journal of Great Lakes Research</em>, 102786. DOI: 10.1016/j.jglr.2026.102786 [<a href="https://www.sciencedirect.com/science/article/pii/S0380133026000468" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Covernton, G. A., M. Ghosh, L. Hermabessiere, K. Bucci, D. Langenfeld, R. McNamee, C. Veneruzzo, <strong>M. J. Hoffman</strong>, D. M. Orihel, M. J. Paterson, J. F. Provencher, M. D. Rennie, and C. M. Rochman (2026). Microplastics reach organs outside the gastrointestinal tract of yellow perch (<em>Perca flavescens</em>) following long-term exposure in large, in-lake mesocosms. <em>Contaminants, Environment, and Society</em>, 1. DOI: 10.1139/ces-2025-0002 [<a href="https://cdnsciencepub.com/doi/abs/10.1139/ces-2025-0002" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Lazcano, R. F., E. Johnson, S. N. Higgins, K. Bucci, R. McNamee, C. Veneruzzo, D. Langenfeld, D. M. Orihel, M. D. Rennie, <strong>M. J. Hoffman</strong>, M. J. Paterson, J. F. Provencher, C. M. Rochman, and T. J. Hoellein (2026). Microplastic addition has no detectable effect on ecosystem metabolism or diel dinitrogen flux in a large in-lake mesocosm experiment under oligotrophic conditions. <em>Limnology and Oceanography</em>, 71 (5), e70392. DOI: 10.1002/lno.70392 [<a href="https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.1002/lno.70392" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Rochman, C. M., D. Langenfeld, R. N. Cable, G. A. Covernton, L. Hermabessiere, R. McNamee, C. Veneruzzo, K. Munno, M. Omer, M. J. Paterson, M. D. Rennie, R. Rooney, M. B. Duhaime, K. M. Jeffries, B. McMeans, D. Orihel, <strong>M. J. Hoffman</strong>, and J. F. Provencher (2025). Where Is All the Plastic? How Microplastic Partitions across Environmental Compartments within a Large Pelagic In-Lake Mesocosm. <em>Environmental Science &amp; Technology</em>, 59 (19), 9768–9778. DOI: 10.1021/acs.est.5c01441 [<a href="https://pubs.acs.org/doi/full/10.1021/acs.est.5c01441" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Rochman, C. M., K. Bucci, D. Langenfeld, R. McNamee, C. Veneruzzo, G. A. Covernton, G. H. Y. Gao, M. Ghosh, R. N. Cable, L. Hermabessiere, R. Lazcano, M. J. Paterson, M. D. Rennie, R. C. Rooney, P. Helm, M. B. Duhaime, T. Hoellein, K. M. Jeffries, <strong>M. J. Hoffman</strong>, D. M. Orihel, and J. F. Provencher (2024). Informing the Exposure Landscape: The Fate of Microplastics in a Large Pelagic In-Lake Mesocosm Experiment. <em>Environmental Science &amp; Technology</em>, 58 (18), 7998–8008. DOI: 10.1021/acs.est.3c08990 [<a href="https://pubs.acs.org/doi/10.1021/acs.est.3c08990" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Zhu, X., <strong>M. J. Hoffman</strong>, and C. M. Rochman (2024). A City-Wide Emissions Inventory of Plastic Pollution. <em>Environmental Science &amp; Technology</em>, 58 (7), 3375–3385. DOI: 10.1021/acs.est.3c04348 [<a href="https://pubs.acs.org/doi/full/10.1021/acs.est.3c04348" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>McIlwraith, H. K., M. Dias, D. M. Orihel, M. D. Rennie, A. L. Harrison, <strong>M. J. Hoffman</strong>, J. F. Provencher, and C. M. Rochman (2024). A Multicompartment Assessment of Microplastic Contamination in Semi-remote Boreal Lakes. <em>Environ Toxicol Chem</em>, 43 (5), 999–1011. DOI: 10.1002/etc.5832 [<a href="https://setac.onlinelibrary.wiley.com/doi/full/10.1002/etc.5832" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Langenfeld, D., K. Bucci, C. Veneruzzo, R. McNamee, G. Gao, C. M. Rochman, M. D. Rennie, <strong>M. J. Hoffman</strong>, D. M. Orihel, J. F. Provencher, S. N. Higgins, and M. J. Paterson (2024). Microplastics at Environmentally Relevant Concentrations Had Minimal Impacts on Pelagic Zooplankton Communities in a Large In-Lake Mesocosm Experiment. <em>Environmental Science &amp; Technology</em>, 58 (43), 19419–19428. DOI: 10.1021/acs.est.4c05327 [<a href="https://pubs.acs.org/doi/full/10.1021/acs.est.4c05327" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Covernton, G. A., A. H. Metherel, B. C. McMeans, K. Bucci, D. Langenfeld, R. McNamee, C. Veneruzzo, <strong>M. J. Hoffman</strong>, D. M. Orihel, M. J. Paterson, J. F. Provencher, M. D. Rennie, and C. M. Rochman (2024). Increasing microplastic exposure had minimal effects on fatty acid composition in zooplankton and yellow perch in a large, in-lake mesocosm experiment. <em>Canadian Journal of Fisheries and Aquatic Sciences</em>, 81 (12), 1717–1727. DOI: 10.1139/cjfas-2024-0149 [<a href="https://www.sciencedirect.com/org/science/article/pii/S0706652X24000429" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Chomiak, K. M., W. A. Owens-Rios, C. M. Bangkong, S. W. Day, N. C. Eddingsaas, <strong>M. J. Hoffman</strong>, A. O. Hudson, and A. C. Tyler (2024). Impact of Microplastic on Freshwater Sediment Biogeochemistry and Microbial Communities Is Polymer Specific. <em>Water</em>, 16 (2), 348. DOI: 10.3390/w16020348 [<a href="https://www.mdpi.com/2073-4441/16/2/348" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Marcotte, C. D., <strong>M. J. Hoffman</strong>, F. H. Fenton, and E. M. Cherry (2023). Reconstructing cardiac electrical excitations from optical mapping recordings. <em>Chaos</em>, 33 (9). DOI: 10.1063/5.0156314 [<a href="https://pubs.aip.org/aip/cha/article/33/9/093141/2913119" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Lobyrev, F. and <strong>M. J. Hoffman</strong> (2023). A method for estimating fish density through the catches of gill nets. <em>Fisheries Management and Ecology</em>, 30 (1), 24–35. [<a href="https://onlinelibrary.wiley.com/doi/full/10.1111/fme.12597" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Wang, J., K. Bucci, P. Helm, T. Hoellein, <strong>M. J. Hoffman</strong>, R. Rooney, and C. Rochman (2022). Runoff and discharge pathways of microplastics into freshwater ecosystems: A systematic review and meta-analysis. <em>FACETS</em>, 7, 1473–1492. DOI: 10.1139/facets-2022-0140 [<a href="https://www.facetsjournal.com/doi/full/10.1139/facets-2022-0140" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Mendez, M. J., <strong>M. J. Hoffman</strong>, E. M. Cherry, C. A. Lemmon, and S. H. Weinberg (2022). A data-assimilation approach to predict population dynamics during epithelial-mesenchymal transition. <em>Biophysical Journal</em>, 121 (16). [<a href="https://www.sciencedirect.com/science/article/abs/pii/S0006349522005604" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Daily, J., A. C. Tyler, and <strong>M. J. Hoffman</strong> (2022). Modeling three-dimensional transport of and impacts of biofouling in Lake Erie and Lake Ontario. <em>J. Great Lakes Res.</em>, 48 (5), 1180–1190. [<a href="https://www.sciencedirect.com/science/article/pii/S0380133022001551" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Daily, J., V. Onink, C. E. Jongedijk, C. Laufkotter, and <strong>M. J. Hoffman</strong> (2021). Incorporating terrain specific beaching within a lagrangian transport plastics model for Lake Erie. <em>Microplastics and Nanoplastics</em>, 1 (1), 19. [<a href="https://doi.org/10.1186/s43591-021-00019-7" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Onink, V., C. Jongedijk, <strong>M. J. Hoffman</strong>, E. Van Sebille, and C. Laufkotter (2021). Global simulations of marine plastic transport show plastic trapping in coastal zones. <em>Environmental Research Letters</em>, 16 (6), 064053. [<a href="https://iopscience.iop.org/article/10.1088/1748-9326/abecbd" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Marcotte, C. D., F. H. Fenton, <strong>M. J. Hoffman</strong>, and E. M. Cherry (2021). Robust data assimilation with noise: Applications to cardiac dynamics. <em>Chaos</em>, 31 (1), 013118. DOI: 10.1063/5.0033539 [<a href="https://aip.scitation.org/doi/10.1063/5.0033539" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li><strong>M. J. Hoffman</strong> and E. M. Cherry (2020). Sensitivity of a data-assimilation system for reconstructing three-dimensional cardiac electrical dynamics. <em>Phil. Trans. R. Soc. A.</em>, 378, 20190388. DOI: 10.1098/rsta.2019.0388 [<a href="http://doi.org/10.1098/rsta.2019.0388" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Rangnekar, A., N. Mokashi, E. J. Ientilucci, C. Kanan, and <strong>M. J. Hoffman</strong> (2020). AeroRIT: A New Scene for Hyperspectral Image Analysis. <em>IEEE Transactions on Geoscience and Remote Sensing</em>, 58 (11), 8116–8124. [<a href="https://ieeexplore.ieee.org/document/9079478" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Daily, J. and <strong>M. J. Hoffman</strong> (2020). Modeling the three-dimensional transport and distribution of multiple microplastic polymer types in Lake Erie. <em>Marine Pollution Bulletin</em>, 154. DOI: 10.1016/j.marpolbul.2020.111024 [<a href="https://www.sciencedirect.com/science/article/abs/pii/S0025326X20301429" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Mendez, M. J., <strong>M. J. Hoffman</strong>, E. M. Cherry, C. A. Lemmon, and S. H. Weinberg (2020). Cell Fate Forecasting: A Data-Assimilation Approach to Predict Epithelial-Mesenchymal Transition. <em>Biophysical Journal</em>, 118 (7), 1749–1768. DOI: 10.1016/j.bpj.2020.02.011 [<a href="https://www.cell.com/biophysj/fulltext/S0006-3495(20)30132-6" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>van Sebille, E., et al. including <strong>M. J. Hoffman</strong> (2020). The physical oceanography of the transport of floating marine debris. <em>Environmental Research Letters</em>, 15 (2), 023003. DOI: 10.1088/1748-9326/ab6d7d [<a href="https://iopscience.iop.org/article/10.1088/1748-9326/ab6d7d" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li><strong>M. J. Hoffman</strong>, B. Zhang, L. W. J. Lanerolle, and C. W. Brown (2020). Evaluating the benefit and cost of assimilating satellite sea surface temperature into the NOAA Chesapeake Bay Operational Forecast System using 4DVAR and LETKF. <em>NOAA Technical Report</em>, 39. [<a href="https://repository.library.noaa.gov/view/noaa/231068" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Mason, S. A., J. Daily, G. Aleid, R. Ricotta, M. Smith, K. Donnelly, R. Knauff, W. Edwards, and <strong>M. J. Hoffman</strong> (2020). High levels of pelagic plastic pollution within the surface waters of Lakes Erie and Ontario. <em>Journal of Great Lakes Research</em>, 46 (2), 277–288. DOI: 10.1016/j.jglr.2019.12.012 [<a href="https://www.sciencedirect.com/science/article/pii/S0380133019302473" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Floyd, C., <strong>M. J. Hoffman</strong>, and E. Fokoue (2020). Shot-by-shot stochastic modeling of individual tennis points. <em>Journal of Quantitative Analysis in Sports</em>, 16 (1), 57–71. DOI: 10.1515/jqas-2018-0036 [<a href="https://doi.org/10.1515/jqas-2018-0036" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Greybush, S. J., et al. including <strong>M. J. Hoffman</strong> (2019). The Ensemble Mars Atmosphere Reanalysis System (EMARS) Version 1.0. <em>Geosci Data J.</em>, 6 (2), 137–150. DOI: 10.1002/gdj3.77 [<a href="https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/gdj3.77" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Parthasarathy, A., A. C. Tyler, <strong>M. J. Hoffman</strong>, M. A. Savka, and A. O. Hudson (2019). Is Plastic Pollution in Aquatic and Terrestrial Environments a Driver for the Transmission of Pathogens and the Evolution of Antibiotic Resistance? <em>Environ. Sci. Technol.</em>, 53 (4), 1744–1745. DOI: 10.1021/acs.est.8b07287 [<a href="https://pubs.acs.org/doi/abs/10.1021/acs.est.8b07287" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Bachmann, C. M., et al. including <strong>M. J. Hoffman</strong> (2018). A Low-Rate Video Approach to Hyperspectral Imaging of Dynamic Scenes. <em>J. Imaging</em>, 5 (1), 6. DOI: 10.3390/jimaging5010006 [<a href="https://www.mdpi.com/2313-433X/5/1/6" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Uzkent, B., A. Rangnekar, and <strong>M. J. Hoffman</strong> (2018). Tracking in Aerial Hyperspectral Videos using Deep Kernelized Correlation Filters. <em>IEEE Transactions on Geoscience and Remote Sensing</em>, 57 (1), 449–461. DOI: 10.1109/TGRS.2018.2856370 [<a href="https://ieeexplore.ieee.org/document/8435971" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Lobyrev, F. and <strong>M. J. Hoffman</strong> (2018). A morphological and geometric method for estimating the selectivity of gill nets. <em>Reviews in Fish Biology and Fisheries</em>, 28 (4), 909–924. DOI: 10.1007/s11160-018-9534-1 [<a href="https://link.springer.com/article/10.1007%2Fs11160-018-9534-1" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>LaVigne, N. S., N. Holt, <strong>M. J. Hoffman</strong>, and E. M. Cherry (2017). Effects of model error on cardiac electrical wave state reconstruction using data assimilation. <em>Chaos</em>, 27, 093911. DOI: 10.1063/1.4999603 [<a href="https://pubs.aip.org/cha/article/27/9/093911/341912/Effects-of-model-error-on-cardiac-electrical-wave" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li><strong>M. J. Hoffman</strong> and E. Hittinger (2017). Inventory and transport of plastic debris in the Laurentian Great Lakes. <em>Marine Pollution Bulletin</em>, 115 (1–2), 273–281. DOI: 10.1016/j.marpolbul.2016.11.061 [<a href="https://www.sciencedirect.com/science/article/pii/S0025326X1630981X" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Uzkent, B., <strong>M. J. Hoffman</strong>, and A. Vodacek (2016). Integrating Hyperspectral Likelihoods in a Multidimensional Assignment Algorithm for Aerial Vehicle Tracking. <em>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</em>, 9 (9), 4325–4333. DOI: 10.1109/JSTARS.2016.2560220 [<a href="https://ieeexplore.ieee.org/document/7471414/" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li><strong>M. J. Hoffman</strong>, N. S. LaVigne, S. T. Scorse, F. H. Fenton, and E. M. Cherry (2016). Reconstructing three-dimensional reentrant cardiac electrical wave dynamics using data assimilation. <em>Chaos</em>, 26, 013107. DOI: 10.1063/1.4940238 [<a href="https://doi.org/10.1063/1.4940238" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Uzkent, B., <strong>M. J. Hoffman</strong>, A. Vodacek, and B. Chen (2014). Feature Matching with an Adaptive Optical Sensor in a Ground Target Tracking System. <em>Sensors Journal IEEE</em>, 15 (1), 510–519. DOI: 10.1109/JSEN.2014.2346152 [<a href="https://ieeexplore.ieee.org/document/6873232" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Urquhart, E., <strong>M. J. Hoffman</strong>, R. R. Murphy, and B. F. Zaitchik (2013). Geospatial Interpolation of MODIS-Derived Salinity and Temperature in the Chesapeake Bay. <em>Remote Sensing of Environment</em>, 135, 167–177. DOI: 10.1016/j.rse.2013.03.034 [<a href="https://www.sciencedirect.com/science/article/pii/S0034425713001211" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Greybush, S. J., E. Kalnay, <strong>M. J. Hoffman</strong>, and R. J. Wilson (2013). Identifying Martian atmospheric instabilities and their physical origins using bred vectors. <em>Q. J. Roy. Meteor. Soc.</em>, 139 (672), 639–653. DOI: 10.1002/qj.1990 [<a href="https://rmets.onlinelibrary.wiley.com/doi/10.1002/qj.1990" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li><strong>M. J. Hoffman</strong>, T. Miyoshi, T. Haine, K. Ide, C. W. Brown, and R. Murtugudde (2012). An advanced data assimilation system for the Chesapeake Bay: Performance evaluation. <em>J. Atmos. and Oceanic Tech.</em>, 29, 1542–1557. DOI: 10.1175/JTECH-D-11-00126.1 [<a href="https://doi.org/10.1175/JTECH-D-11-00126.1" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Urquhart, E., B. F. Zaitchik, <strong>M. J. Hoffman</strong>, S. Guikema, and E. F. Geiger (2012). Remotely Sensed Estimates of Surface Salinity in the Chesapeake Bay: A Statistical Approach. <em>Remote Sensing of Environment</em>, 123, 522–531. DOI: 10.1016/j.rse.2012.04.008 [<a href="https://doi.org/10.1016/j.rse.2012.04.008" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Greybush, S. J., R. J. Wilson, R. N. Hoffman, <strong>M. J. Hoffman</strong>, T. Miyoshi, K. Ide, T. McConnochie, and E. Kalnay (2012). Ensemble Kalman Filter Data Assimilation of Thermal Emission Spectrometer Temperature Retrievals into a Mars GCM. <em>J. Geophys. Res.</em>, 117, E11008. DOI: 10.1029/2012JE004097 [<a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012JE004097" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li><strong>M. J. Hoffman</strong>, J. Eluszkiewicz, D. Weisenstein, G. Uymin, and J.-L. Moncet (2012). Assessment of Mars Atmospheric Temperature Retrievals from the Thermal Emission Spectrometer Radiances. <em>Icarus</em>, 220 (2), 1031–1039. DOI: 10.1016/j.icarus.2012.06.039 [<a href="https://doi.org/10.1016/j.icarus.2012.06.039" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li><strong>M. J. Hoffman</strong>, S. J. Greybush, R. J. Wilson, G. Gyarmati, R. N. Hoffman, E. Kalnay, K. Ide, E. Kostelich, T. Miyoshi, and I. Szunyogh (2010). An ensemble Kalman filter data assimilation system for the Martian atmosphere: Implementation and simulation experiments. <em>Icarus</em>, 209, 470–481. DOI: 10.1016/j.icarus.2010.03.034 [<a href="https://doi.org/10.1016/j.icarus.2010.03.034" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li><strong>M. J. Hoffman</strong>, E. Kalnay, J. A. Carton, and S. C. Yang (2009). Use of breeding to detect and explain instabilities in the global ocean. <em>Geophys. Res. Lett.</em>, 36, L12608. DOI: 10.1029/2009GL037729 [<a href="https://doi.org/10.1029/2009GL037729" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Gibbons, K. S., <strong>M. J. Hoffman</strong>, and W. K. Wootters (2004). Discrete phase space based on finite fields. <em>Phys. Rev. A</em>, 70, 062101. DOI: 10.1103/PhysRevA.70.062101 [<a href="https://doi.org/10.1103/PhysRevA.70.062101" target="_blank" rel="noopener">Publisher Link</a>]</li>
-      </ol>
-
-      <!-- ── Peer-Reviewed Conference Papers ── -->
-      <div class="topic-head accent-purple" id="peer-reviewed-conference"><h2>Peer-reviewed conference papers</h2></div>
-      <ol reversed class="pub-list accent-purple">
-        <li>Rangnekar, A., C. Kanan, and <strong>M. J. Hoffman</strong> (2023). Semantic Segmentation with Active Semi-Supervised Learning. <em>2023 IEEE/CVF Winter Conference on Applications of Computer Vision</em>. [<a href="https://openaccess.thecvf.com/content/WACV2023/papers/Rangnekar_Semantic_Segmentation_With_Active_Semi-Supervised_Learning_WACV_2023_paper.pdf" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Rangnekar, A., C. Kanan, and <strong>M. J. Hoffman</strong> (2022). Semantic Segmentation with Active Semi-Supervised Representation Learning. <em>2022 British Machine Vision Conference</em>. [<a href="https://arxiv.org/abs/2210.08403" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Mulhollan, Z., M. Gamarra, A. Vodacek, and <strong>M. J. Hoffman</strong> (2022). Essential Properties of a Multimodal Hypersonic Object Detection and Tracking System. <em>DDDAS2022 Conference</em>, October 2022.</li>
-
-        <li>Rangnekar, A., E. Ientilucci, C. Kanan, and <strong>M. J. Hoffman</strong> (2022). SpecAL: Towards Active Learning for Semantic Segmentation of Hyperspectral Imagery. <em>DDDAS2022 Conference</em>. [<a href="https://aneesh3108.github.io/papers/DDDAS_2022__SpecAL.pdf" target="_blank" rel="noopener">Author PDF</a>]</li>
-
-        <li>Rangnekar, A., Z. Mulhollan, A. Vodacek, <strong>M. J. Hoffman</strong>, et al. (2022). Semi-supervised hyperspectral object detection challenge results — PBVS 2022. <em>CVPR Workshops</em>. [<a href="https://openaccess.thecvf.com/content/CVPR2022W/PBVS/papers/Rangnekar_Semi-Supervised_Hyperspectral_Object_Detection_Challenge_Results_-_PBVS_2022_CVPRW_2022_paper.pdf" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Rangnekar, A., C. Hong, C. Rochman, and <strong>M. J. Hoffman</strong> (2022). On fine-grained micro-plastics classification — FGVC 2022. <em>CVPR Workshops</em>. [<a href="https://drive.google.com/file/d/1kocRj2Ph_gXC4ZKPWluwODBoZPRbYLvQ/view" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Rangnekar, A., Y. Yao, <strong>M. J. Hoffman</strong>, and A. Divakaran (2021). Fine-Tuning for One-Look Regression Vehicle Counting in Low-Shot Aerial Datasets. <em>Pattern Recognition. ICPR International Workshops</em>, pp. 5–18. Springer. [<a href="https://doi.org/10.1007/978-3-030-68793-9_1" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Mulhollan, Z., A. Rangnekar, A. Vodacek, and <strong>M. J. Hoffman</strong> (2020). Occlusion Detection for Dynamic Adaptation. <em>Dynamic Data Driven Application Systems</em>, pp. 337–344. Springer. DOI: 10.1007/978-3-030-61725-7_39 [<a href="https://link.springer.com/chapter/10.1007/978-3-030-61725-7_39" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Rangnekar, A., E. Ientilucci, C. Kanan, and <strong>M. J. Hoffman</strong> (2020). Uncertainty Estimation for Semantic Segmentation of Hyperspectral Imagery. <em>DDDAS 2020</em>, LNCS vol 12312. Springer. DOI: 10.1007/978-3-030-61725-7_20 [<a href="https://link.springer.com/chapter/10.1007/978-3-030-61725-7_20" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Mulhollan, Z., A. Rangnekar, T. Bauch, <strong>M. J. Hoffman</strong>, and A. Vodacek (2020). Calibrated Vehicle Paint Signatures for Simulating Hyperspectral Imagery. <em>CVPR Workshops</em>, June 2020. [<a href="https://openaccess.thecvf.com/content_CVPRW_2020/html/w6/Mulhollan_Calibrated_Vehicle_Paint_Signatures_for_Simulating_Hyperspectral_Imagery_CVPRW_2020_paper.html" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Li, H., L. Pan, E. J. Lee, Z. Li, <strong>M. J. Hoffman</strong>, A. Vodacek, and S. S. Bhattacharyya (2019). Hyperspectral Video Processing on Resource-Constrained Platforms. <em>WHISPERS 2019</em>, Amsterdam. DOI: 10.1109/WHISPERS.2019.8921138 [<a href="https://ieeexplore.ieee.org/document/8921138" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Rangnekar, A. and <strong>M. J. Hoffman</strong> (2019). Learning representations to predict landslide occurrences and detect illegal mining across multiple domains. <em>ICML 2019</em>. [<a href="https://www.climatechange.ai/papers/icml2019/43.html" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Uzkent, B., A. Rangnekar, and <strong>M. J. Hoffman</strong> (2017). Aerial Vehicle Tracking by Adaptive Fusion of Hyperspectral Likelihood Maps. <em>CVPR Workshop: Perception Beyond the Visible Spectrum</em>, July 2017. [<a href="https://ieeexplore.ieee.org/document/8014769/" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Uzkent, B., <strong>M. J. Hoffman</strong>, and A. Vodacek (2016). Real-time Vehicle Tracking in Aerial Video using Hyperspectral Features. <em>CVPR Workshop: Moving Cameras Meet Video Surveillance</em>, June 2016. [<a href="http://www.cv-foundation.org/openaccess/content_cvpr_2016_workshops/w29/html/Uzkent_Real-Time_Vehicle_Tracking_CVPR_2016_paper.html" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Uzkent, B., <strong>M. J. Hoffman</strong>, and A. Vodacek (2015). Spectral Validation of Measurements in a Vehicle Tracking DDDAS. <em>Procedia Computer Science</em>, 51, pp. 2493–2502. DOI: 10.1016/j.procs.2015.05.358 [<a href="http://www.sciencedirect.com/science/article/pii/S1877050915011667" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Uzkent, B., <strong>M. J. Hoffman</strong>, and A. Vodacek (2015). Efficient integration of spectral features for vehicle tracking utilizing an adaptive sensor. <em>Proc. SPIE 9407</em>, 940707. DOI: 10.1117/12.2082266 [<a href="http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=2195299" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Uzkent, B., <strong>M. J. Hoffman</strong>, A. Vodacek, J. P. Kerekes, and B. Chen (2013). Feature Matching and Adaptive Prediction Models in an Object Tracking DDDAS. <em>Procedia Computer Science</em>, 18, 1939–1948. DOI: 10.1016/j.procs.2013.05.363 [<a href="http://www.sciencedirect.com/science/article/pii/S1877050913005061" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Vodacek, A., J. P. Kerekes, and <strong>M. J. Hoffman</strong> (2012). Adaptive optical sensing in an object tracking DDDAS. <em>Procedia Computer Science</em>, 9, 1159–1166. DOI: 10.1016/j.procs.2012.04.125 [<a href="https://www.sciencedirect.com/science/article/pii/S1877050912002463" target="_blank" rel="noopener">Publisher Link</a>]</li>
-      </ol>
-
-      <!-- ── Book Chapters ── -->
-      <div class="topic-head accent-gold" id="book-chapters"><h2>Book chapters</h2></div>
-      <ol reversed class="pub-list accent-gold">
-        <li><strong>Hoffman, M.J.</strong>, J. Daily, and A.C. Tyler (2025). Plastic input, transport, and fate in the ocean. In: Shumway, S.E. and J.E. Ward (eds) <em>Plastics in the Sea: Occurrence and Impacts</em>. Academic Press, pp. 137–160. doi:10.1016/B978-0-12-822324-6.00013-X [<a href="https://www.sciencedirect.com/science/chapter/edited-volume/pii/B978012822324600013X" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li><strong>Hoffman, M.J.</strong>, A. Rangnekar, Z. Mulhollan, and A. Vodacek (2023). DDDAS-Based Remote Sensing. In: Darema, F., Blasch, E.P., Ravela, S., Aved, A.J. (eds) <em>Handbook of Dynamic Data Driven Applications Systems</em>. Springer, Cham. DOI: 10.1007/978-3-031-27986-7_20 [<a href="https://doi.org/10.1007/978-3-031-27986-7_20" target="_blank" rel="noopener">Publisher Link</a>]</li>
-      </ol>
-
-      <!-- ── Commentary / Popular Press ── -->
-      <div class="topic-head accent-green" id="commentary"><h2>Commentary and popular press</h2></div>
-      <ol reversed class="pub-list accent-green">
-        <li><strong>Hoffman, M.J.</strong> and A.C. Tyler (2018). <a href="https://theconversation.com/tons-of-plastic-trash-enter-the-great-lakes-every-year-where-does-it-go-100423" target="_blank" rel="noopener">Tons of plastic trash enter the Great Lakes every year — where does it go?</a> <em>The Conversation.</em></li>
-      </ol>
-
-      <!-- ── Conference Papers ── -->
-      <div class="topic-head accent-purple" id="conference"><h2>Conference papers</h2></div>
-      <ol reversed class="pub-list accent-purple">
-        <li>H. Li, L. Pan, Z. Li, <strong>M. J. Hoffman</strong>, A. Vodacek, and S. S. Bhattacharyya (2018). Design methods for hyperspectral video processing on resource-constrained platforms. <em>Proceedings of the Hyperspectral Imaging &amp; Applications Conference</em>, pp. 2, October 2018.</li>
-
-        <li>Uzkent, B., <strong>M. J. Hoffman</strong>, A. Vodacek, and B. Chen (2015). Background image understanding and adaptive imaging for vehicle tracking. <em>Proc. SPIE 9460</em>, 94600F. DOI: 10.1117/12.2177494 [<a href="http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=2297332" target="_blank" rel="noopener">Publisher Link</a>]</li>
-
-        <li>Uzkent, B., <strong>M. J. Hoffman</strong>, E. Cherry, and N. Cahill (2014). 3-D MRI Cardiac Segmentation using Graph Cuts. <em>Proc. IEEE Western New York Image Processing Workshop</em>, pp. 47–51. DOI: 10.1109/WNYIPW.2014.6999484 [<a href="http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6999484" target="_blank" rel="noopener">Publisher Link</a>]</li>
-      </ol>
-
+      <p class="sr-only" id="filter-status" role="status"></p>
+      <section class="pub-section" aria-labelledby="journal">
+        <h2 id="journal">Journal papers</h2>
+        <div class="pub-year">
+          <h3>2026</h3>
+          <ol reversed start="50" class="pub-list">
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://pubs.acs.org/doi/10.1021/acs.est.6c09040" target="_blank" rel="noopener">Microplastics Rapidly Sink and Beach in a Whole-Lake Experiment</a>
+              <p>Rochman, C. M., <strong>M. J. Hoffman</strong>, et al. (2026). <em>Environmental Science &amp; Technology</em>, 60 (46), 33597–33608. <a class="doi" href="https://doi.org/10.1021/acs.est.6c09040" target="_blank" rel="noopener">doi:10.1021/acs.est.6c09040</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://pubs.aip.org/aip/cha/article/36/10/103120/3406398/Strongly-and-weakly-coupled-data-assimilation-for" target="_blank" rel="noopener">Strongly and weakly coupled data assimilation for reconstruction of three-dimensional synthetic and experimental cardiac electrical excitation states with sparse observations</a>
+              <p>Marcotte, C. D., <strong>M. J. Hoffman</strong>, F. H. Fenton, and E. M. Cherry (2026). <em>Chaos</em>, 36 (10), 103120. <a class="doi" href="https://doi.org/10.1063/5.0335582" target="_blank" rel="noopener">doi:10.1063/5.0335582</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://iopscience.iop.org/article/10.1088/2515-7620/ae76df" target="_blank" rel="noopener">How size-dependent settling can both bias and inform microplastics observations</a>
+              <p><strong>M. J. Hoffman</strong> and M. H. DiBenedetto (2026). <em>Environmental Research Communications</em>, 8 (6), 065061. <a class="doi" href="https://doi.org/10.1088/2515-7620/ae76df" target="_blank" rel="noopener">doi:10.1088/2515-7620/ae76df</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://iopscience.iop.org/article/10.1088/1748-9326/ae74e5/meta" target="_blank" rel="noopener">Comparison of inventories of plastic in different global marine reservoirs</a>
+              <p>Zhu, X., K. L. Law, and <strong>M. J. Hoffman</strong> (2026). <em>Environmental Research Letters</em>, 21 (12), 123002. <a class="doi" href="https://doi.org/10.1088/1748-9326/ae74e5" target="_blank" rel="noopener">doi:10.1088/1748-9326/ae74e5</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://academic.oup.com/etc/advance-article-abstract/doi/10.1093/etojnl/vgag125/8703057" target="_blank" rel="noopener">Microplastics with and without chemical additives modestly affected phytoplankton and zooplankton in a large in-lake mesocosm study</a>
+              <p>Langenfeld, D., C. Veneruzzo, R. N. Cable, K. Wang, C. M. Rochman, M. D. Rennie, <strong>M. J. Hoffman</strong>, D. M. Orihel, J. F. Provencher, S. N. Higgins, and M. J. Paterson (2026). <em>Environmental Toxicology and Chemistry</em>, 45 (8), 2356–2366. <a class="doi" href="https://doi.org/10.1093/etojnl/vgag125" target="_blank" rel="noopener">doi:10.1093/etojnl/vgag125</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://www.sciencedirect.com/science/article/pii/S0380133026000468" target="_blank" rel="noopener">Sensitivity of circulation, thermal structure, and transient features to surface forcing in a Lake Erie FVCOM model</a>
+              <p>Russell, D., <strong>M. J. Hoffman</strong>, and K. Ide (2026). <em>Journal of Great Lakes Research</em>, 52 (3), 102786. <a class="doi" href="https://doi.org/10.1016/j.jglr.2026.102786" target="_blank" rel="noopener">doi:10.1016/j.jglr.2026.102786</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://cdnsciencepub.com/doi/abs/10.1139/ces-2025-0002" target="_blank" rel="noopener">Microplastics reach organs outside the gastrointestinal tract of yellow perch (<em>Perca flavescens</em>) following long-term exposure in large, in-lake mesocosms</a>
+              <p>Covernton, G. A., M. Ghosh, L. Hermabessiere, K. Bucci, D. Langenfeld, R. McNamee, C. Veneruzzo, <strong>M. J. Hoffman</strong>, D. M. Orihel, M. J. Paterson, J. F. Provencher, M. D. Rennie, and C. M. Rochman (2026). <em>Contaminants, Environment, and Society</em>, 1. <a class="doi" href="https://doi.org/10.1139/ces-2025-0002" target="_blank" rel="noopener">doi:10.1139/ces-2025-0002</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.1002/lno.70392" target="_blank" rel="noopener">Microplastic addition has no detectable effect on ecosystem metabolism or diel dinitrogen flux in a large in-lake mesocosm experiment under oligotrophic conditions</a>
+              <p>Lazcano, R. F., E. Johnson, S. N. Higgins, K. Bucci, R. McNamee, C. Veneruzzo, D. Langenfeld, D. M. Orihel, M. D. Rennie, <strong>M. J. Hoffman</strong>, M. J. Paterson, J. F. Provencher, C. M. Rochman, and T. J. Hoellein (2026). <em>Limnology and Oceanography</em>, 71 (5), e70392. <a class="doi" href="https://doi.org/10.1002/lno.70392" target="_blank" rel="noopener">doi:10.1002/lno.70392</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+          </ol>
         </div>
+        <div class="pub-year">
+          <h3>2025</h3>
+          <ol reversed start="42" class="pub-list">
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://pubs.acs.org/doi/full/10.1021/acs.est.5c01441" target="_blank" rel="noopener">Where Is All the Plastic? How Microplastic Partitions across Environmental Compartments within a Large Pelagic In-Lake Mesocosm</a>
+              <p>Rochman, C. M., D. Langenfeld, R. N. Cable, G. A. Covernton, L. Hermabessiere, R. McNamee, C. Veneruzzo, K. Munno, M. Omer, M. J. Paterson, M. D. Rennie, R. Rooney, M. B. Duhaime, K. M. Jeffries, B. McMeans, D. Orihel, <strong>M. J. Hoffman</strong>, and J. F. Provencher (2025). <em>Environmental Science &amp; Technology</em>, 59 (19), 9768–9778. <a class="doi" href="https://doi.org/10.1021/acs.est.5c01441" target="_blank" rel="noopener">doi:10.1021/acs.est.5c01441</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2024</h3>
+          <ol reversed start="41" class="pub-list">
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://pubs.acs.org/doi/10.1021/acs.est.3c08990" target="_blank" rel="noopener">Informing the Exposure Landscape: The Fate of Microplastics in a Large Pelagic In-Lake Mesocosm Experiment</a>
+              <p>Rochman, C. M., K. Bucci, D. Langenfeld, R. McNamee, C. Veneruzzo, G. A. Covernton, G. H. Y. Gao, M. Ghosh, R. N. Cable, L. Hermabessiere, R. Lazcano, M. J. Paterson, M. D. Rennie, R. C. Rooney, P. Helm, M. B. Duhaime, T. Hoellein, K. M. Jeffries, <strong>M. J. Hoffman</strong>, D. M. Orihel, and J. F. Provencher (2024). <em>Environmental Science &amp; Technology</em>, 58 (18), 7998–8008. <a class="doi" href="https://doi.org/10.1021/acs.est.3c08990" target="_blank" rel="noopener">doi:10.1021/acs.est.3c08990</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://pubs.acs.org/doi/full/10.1021/acs.est.3c04348" target="_blank" rel="noopener">A City-Wide Emissions Inventory of Plastic Pollution</a>
+              <p>Zhu, X., <strong>M. J. Hoffman</strong>, and C. M. Rochman (2024). <em>Environmental Science &amp; Technology</em>, 58 (7), 3375–3385. <a class="doi" href="https://doi.org/10.1021/acs.est.3c04348" target="_blank" rel="noopener">doi:10.1021/acs.est.3c04348</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://setac.onlinelibrary.wiley.com/doi/full/10.1002/etc.5832" target="_blank" rel="noopener">A Multicompartment Assessment of Microplastic Contamination in Semi-remote Boreal Lakes</a>
+              <p>McIlwraith, H. K., M. Dias, D. M. Orihel, M. D. Rennie, A. L. Harrison, <strong>M. J. Hoffman</strong>, J. F. Provencher, and C. M. Rochman (2024). <em>Environmental Toxicology and Chemistry</em>, 43 (5), 999–1011. <a class="doi" href="https://doi.org/10.1002/etc.5832" target="_blank" rel="noopener">doi:10.1002/etc.5832</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://pubs.acs.org/doi/full/10.1021/acs.est.4c05327" target="_blank" rel="noopener">Microplastics at Environmentally Relevant Concentrations Had Minimal Impacts on Pelagic Zooplankton Communities in a Large In-Lake Mesocosm Experiment</a>
+              <p>Langenfeld, D., K. Bucci, C. Veneruzzo, R. McNamee, G. Gao, C. M. Rochman, M. D. Rennie, <strong>M. J. Hoffman</strong>, D. M. Orihel, J. F. Provencher, S. N. Higgins, and M. J. Paterson (2024). <em>Environmental Science &amp; Technology</em>, 58 (43), 19419–19428. <a class="doi" href="https://doi.org/10.1021/acs.est.4c05327" target="_blank" rel="noopener">doi:10.1021/acs.est.4c05327</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://www.sciencedirect.com/org/science/article/pii/S0706652X24000429" target="_blank" rel="noopener">Increasing microplastic exposure had minimal effects on fatty acid composition in zooplankton and yellow perch in a large, in-lake mesocosm experiment</a>
+              <p>Covernton, G. A., A. H. Metherel, B. C. McMeans, K. Bucci, D. Langenfeld, R. McNamee, C. Veneruzzo, <strong>M. J. Hoffman</strong>, D. M. Orihel, M. J. Paterson, J. F. Provencher, M. D. Rennie, and C. M. Rochman (2024). <em>Canadian Journal of Fisheries and Aquatic Sciences</em>, 81 (12), 1717–1727. <a class="doi" href="https://doi.org/10.1139/cjfas-2024-0149" target="_blank" rel="noopener">doi:10.1139/cjfas-2024-0149</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://www.mdpi.com/2073-4441/16/2/348" target="_blank" rel="noopener">Impact of Microplastic on Freshwater Sediment Biogeochemistry and Microbial Communities Is Polymer Specific</a>
+              <p>Chomiak, K. M., W. A. Owens-Rios, C. M. Bangkong, S. W. Day, N. C. Eddingsaas, <strong>M. J. Hoffman</strong>, A. O. Hudson, and A. C. Tyler (2024). <em>Water</em>, 16 (2), 348. <a class="doi" href="https://doi.org/10.3390/w16020348" target="_blank" rel="noopener">doi:10.3390/w16020348</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2023</h3>
+          <ol reversed start="35" class="pub-list">
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://pubs.aip.org/aip/cha/article/33/9/093141/2913119" target="_blank" rel="noopener">Reconstructing cardiac electrical excitations from optical mapping recordings</a>
+              <p>Marcotte, C. D., <strong>M. J. Hoffman</strong>, F. H. Fenton, and E. M. Cherry (2023). <em>Chaos</em>, 33 (9), 093141. <a class="doi" href="https://doi.org/10.1063/5.0156314" target="_blank" rel="noopener">doi:10.1063/5.0156314</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-grey" data-topic="other">
+              <a class="ptitle" href="https://onlinelibrary.wiley.com/doi/full/10.1111/fme.12597" target="_blank" rel="noopener">A method for estimating fish density through the catches of gill nets</a>
+              <p>Lobyrev, F. and <strong>M. J. Hoffman</strong> (2023). <em>Fisheries Management and Ecology</em>, 30 (1), 24–35. <a class="doi" href="https://doi.org/10.1111/fme.12597" target="_blank" rel="noopener">doi:10.1111/fme.12597</a></p>
+              <span class="tag">Other</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2022</h3>
+          <ol reversed start="33" class="pub-list">
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://www.facetsjournal.com/doi/full/10.1139/facets-2022-0140" target="_blank" rel="noopener">Runoff and discharge pathways of microplastics into freshwater ecosystems: A systematic review and meta-analysis</a>
+              <p>Wang, J., K. Bucci, P. Helm, T. Hoellein, <strong>M. J. Hoffman</strong>, R. Rooney, and C. Rochman (2022). <em>FACETS</em>, 7, 1473–1492. <a class="doi" href="https://doi.org/10.1139/facets-2022-0140" target="_blank" rel="noopener">doi:10.1139/facets-2022-0140</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://www.sciencedirect.com/science/article/abs/pii/S0006349522005604" target="_blank" rel="noopener">A data-assimilation approach to predict population dynamics during epithelial-mesenchymal transition</a>
+              <p>Mendez, M. J., <strong>M. J. Hoffman</strong>, E. M. Cherry, C. A. Lemmon, and S. H. Weinberg (2022). <em>Biophysical Journal</em>, 121 (16), 3061–3080. <a class="doi" href="https://doi.org/10.1016/j.bpj.2022.07.014" target="_blank" rel="noopener">doi:10.1016/j.bpj.2022.07.014</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://www.sciencedirect.com/science/article/pii/S0380133022001551" target="_blank" rel="noopener">Modeling three-dimensional transport of microplastics and impacts of biofouling in Lake Erie and Lake Ontario</a>
+              <p>Daily, J., A. C. Tyler, and <strong>M. J. Hoffman</strong> (2022). <em>Journal of Great Lakes Research</em>, 48 (5), 1180–1190. <a class="doi" href="https://doi.org/10.1016/j.jglr.2022.07.001" target="_blank" rel="noopener">doi:10.1016/j.jglr.2022.07.001</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2021</h3>
+          <ol reversed start="30" class="pub-list">
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://doi.org/10.1186/s43591-021-00019-7" target="_blank" rel="noopener">Incorporating terrain specific beaching within a lagrangian transport plastics model for Lake Erie</a>
+              <p>Daily, J., V. Onink, C. E. Jongedijk, C. Laufkotter, and <strong>M. J. Hoffman</strong> (2021). <em>Microplastics and Nanoplastics</em>, 1 (1), 19. <a class="doi" href="https://doi.org/10.1186/s43591-021-00019-7" target="_blank" rel="noopener">doi:10.1186/s43591-021-00019-7</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://iopscience.iop.org/article/10.1088/1748-9326/abecbd" target="_blank" rel="noopener">Global simulations of marine plastic transport show plastic trapping in coastal zones</a>
+              <p>Onink, V., C. Jongedijk, <strong>M. J. Hoffman</strong>, E. van Sebille, and C. Laufkotter (2021). <em>Environmental Research Letters</em>, 16 (6), 064053. <a class="doi" href="https://doi.org/10.1088/1748-9326/abecbd" target="_blank" rel="noopener">doi:10.1088/1748-9326/abecbd</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://aip.scitation.org/doi/10.1063/5.0033539" target="_blank" rel="noopener">Robust data assimilation with noise: Applications to cardiac dynamics</a>
+              <p>Marcotte, C. D., F. H. Fenton, <strong>M. J. Hoffman</strong>, and E. M. Cherry (2021). <em>Chaos</em>, 31 (1), 013118. <a class="doi" href="https://doi.org/10.1063/5.0033539" target="_blank" rel="noopener">doi:10.1063/5.0033539</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2020</h3>
+          <ol reversed start="27" class="pub-list">
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://doi.org/10.1098/rsta.2019.0388" target="_blank" rel="noopener">Sensitivity of a data-assimilation system for reconstructing three-dimensional cardiac electrical dynamics</a>
+              <p><strong>M. J. Hoffman</strong> and E. M. Cherry (2020). <em>Philosophical Transactions of the Royal Society A</em>, 378, 20190388. <a class="doi" href="https://doi.org/10.1098/rsta.2019.0388" target="_blank" rel="noopener">doi:10.1098/rsta.2019.0388</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://ieeexplore.ieee.org/document/9079478" target="_blank" rel="noopener">AeroRIT: A New Scene for Hyperspectral Image Analysis</a>
+              <p>Rangnekar, A., N. Mokashi, E. J. Ientilucci, C. Kanan, and <strong>M. J. Hoffman</strong> (2020). <em>IEEE Transactions on Geoscience and Remote Sensing</em>, 58 (11), 8116–8124. <a class="doi" href="https://doi.org/10.1109/tgrs.2020.2987199" target="_blank" rel="noopener">doi:10.1109/tgrs.2020.2987199</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://www.sciencedirect.com/science/article/abs/pii/S0025326X20301429" target="_blank" rel="noopener">Modeling the three-dimensional transport and distribution of multiple microplastic polymer types in Lake Erie</a>
+              <p>Daily, J. and <strong>M. J. Hoffman</strong> (2020). <em>Marine Pollution Bulletin</em>, 154, 111024. <a class="doi" href="https://doi.org/10.1016/j.marpolbul.2020.111024" target="_blank" rel="noopener">doi:10.1016/j.marpolbul.2020.111024</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://www.cell.com/biophysj/fulltext/S0006-3495(20)30132-6" target="_blank" rel="noopener">Cell Fate Forecasting: A Data-Assimilation Approach to Predict Epithelial-Mesenchymal Transition</a>
+              <p>Mendez, M. J., <strong>M. J. Hoffman</strong>, E. M. Cherry, C. A. Lemmon, and S. H. Weinberg (2020). <em>Biophysical Journal</em>, 118 (7), 1749–1768. <a class="doi" href="https://doi.org/10.1016/j.bpj.2020.02.011" target="_blank" rel="noopener">doi:10.1016/j.bpj.2020.02.011</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://iopscience.iop.org/article/10.1088/1748-9326/ab6d7d" target="_blank" rel="noopener">The physical oceanography of the transport of floating marine debris</a>
+              <p>van Sebille, E., et al. including <strong>M. J. Hoffman</strong> (2020). <em>Environmental Research Letters</em>, 15 (2), 023003. <a class="doi" href="https://doi.org/10.1088/1748-9326/ab6d7d" target="_blank" rel="noopener">doi:10.1088/1748-9326/ab6d7d</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://repository.library.noaa.gov/view/noaa/231068" target="_blank" rel="noopener">Evaluating the benefit and cost of assimilating satellite sea surface temperature into the NOAA Chesapeake Bay Operational Forecast System using 4DVAR and LETKF</a>
+              <p><strong>M. J. Hoffman</strong>, B. Zhang, L. W. J. Lanerolle, and C. W. Brown (2020). <em>NOAA Technical Report</em>, 39.</p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://www.sciencedirect.com/science/article/pii/S0380133019302473" target="_blank" rel="noopener">High levels of pelagic plastic pollution within the surface waters of Lakes Erie and Ontario</a>
+              <p>Mason, S. A., J. Daily, G. Aleid, R. Ricotta, M. Smith, K. Donnelly, R. Knauff, W. Edwards, and <strong>M. J. Hoffman</strong> (2020). <em>Journal of Great Lakes Research</em>, 46 (2), 277–288. <a class="doi" href="https://doi.org/10.1016/j.jglr.2019.12.012" target="_blank" rel="noopener">doi:10.1016/j.jglr.2019.12.012</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+            <li class="accent-grey" data-topic="other">
+              <a class="ptitle" href="https://doi.org/10.1515/jqas-2018-0036" target="_blank" rel="noopener">Shot-by-shot stochastic modeling of individual tennis points</a>
+              <p>Floyd, C., <strong>M. J. Hoffman</strong>, and E. Fokoue (2020). <em>Journal of Quantitative Analysis in Sports</em>, 16 (1), 57–71. <a class="doi" href="https://doi.org/10.1515/jqas-2018-0036" target="_blank" rel="noopener">doi:10.1515/jqas-2018-0036</a></p>
+              <span class="tag">Other</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2019</h3>
+          <ol reversed start="19" class="pub-list">
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/gdj3.77" target="_blank" rel="noopener">The Ensemble Mars Atmosphere Reanalysis System (EMARS) Version 1.0</a>
+              <p>Greybush, S. J., et al. including <strong>M. J. Hoffman</strong> (2019). <em>Geoscience Data Journal</em>, 6 (2), 137–150. <a class="doi" href="https://doi.org/10.1002/gdj3.77" target="_blank" rel="noopener">doi:10.1002/gdj3.77</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://pubs.acs.org/doi/abs/10.1021/acs.est.8b07287" target="_blank" rel="noopener">Is Plastic Pollution in Aquatic and Terrestrial Environments a Driver for the Transmission of Pathogens and the Evolution of Antibiotic Resistance?</a>
+              <p>Parthasarathy, A., A. C. Tyler, <strong>M. J. Hoffman</strong>, M. A. Savka, and A. O. Hudson (2019). <em>Environmental Science &amp; Technology</em>, 53 (4), 1744–1745. <a class="doi" href="https://doi.org/10.1021/acs.est.8b07287" target="_blank" rel="noopener">doi:10.1021/acs.est.8b07287</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2018</h3>
+          <ol reversed start="17" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://www.mdpi.com/2313-433X/5/1/6" target="_blank" rel="noopener">A Low-Rate Video Approach to Hyperspectral Imaging of Dynamic Scenes</a>
+              <p>Bachmann, C. M., et al. including <strong>M. J. Hoffman</strong> (2018). <em>Journal of Imaging</em>, 5 (1), 6. <a class="doi" href="https://doi.org/10.3390/jimaging5010006" target="_blank" rel="noopener">doi:10.3390/jimaging5010006</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://ieeexplore.ieee.org/document/8435971" target="_blank" rel="noopener">Tracking in Aerial Hyperspectral Videos using Deep Kernelized Correlation Filters</a>
+              <p>Uzkent, B., A. Rangnekar, and <strong>M. J. Hoffman</strong> (2018). <em>IEEE Transactions on Geoscience and Remote Sensing</em>, 57 (1), 449–461. <a class="doi" href="https://doi.org/10.1109/TGRS.2018.2856370" target="_blank" rel="noopener">doi:10.1109/TGRS.2018.2856370</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-grey" data-topic="other">
+              <a class="ptitle" href="https://link.springer.com/article/10.1007%2Fs11160-018-9534-1" target="_blank" rel="noopener">A morphological and geometric method for estimating the selectivity of gill nets</a>
+              <p>Lobyrev, F. and <strong>M. J. Hoffman</strong> (2018). <em>Reviews in Fish Biology and Fisheries</em>, 28 (4), 909–924. <a class="doi" href="https://doi.org/10.1007/s11160-018-9534-1" target="_blank" rel="noopener">doi:10.1007/s11160-018-9534-1</a></p>
+              <span class="tag">Other</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2017</h3>
+          <ol reversed start="14" class="pub-list">
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://pubs.aip.org/cha/article/27/9/093911/341912/Effects-of-model-error-on-cardiac-electrical-wave" target="_blank" rel="noopener">Effects of model error on cardiac electrical wave state reconstruction using data assimilation</a>
+              <p>LaVigne, N. S., N. Holt, <strong>M. J. Hoffman</strong>, and E. M. Cherry (2017). <em>Chaos</em>, 27 (9), 093911. <a class="doi" href="https://doi.org/10.1063/1.4999603" target="_blank" rel="noopener">doi:10.1063/1.4999603</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://www.sciencedirect.com/science/article/pii/S0025326X1630981X" target="_blank" rel="noopener">Inventory and transport of plastic debris in the Laurentian Great Lakes</a>
+              <p><strong>M. J. Hoffman</strong> and E. Hittinger (2017). <em>Marine Pollution Bulletin</em>, 115 (1–2), 273–281. <a class="doi" href="https://doi.org/10.1016/j.marpolbul.2016.11.061" target="_blank" rel="noopener">doi:10.1016/j.marpolbul.2016.11.061</a> <a href="docs/Hoffman_plastic_MPB_preprint.pdf" target="_blank" rel="noopener">Free PDF</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2016</h3>
+          <ol reversed start="12" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://ieeexplore.ieee.org/document/7471414/" target="_blank" rel="noopener">Integrating Hyperspectral Likelihoods in a Multidimensional Assignment Algorithm for Aerial Vehicle Tracking</a>
+              <p>Uzkent, B., <strong>M. J. Hoffman</strong>, and A. Vodacek (2016). <em>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</em>, 9 (9), 4325–4333. <a class="doi" href="https://doi.org/10.1109/JSTARS.2016.2560220" target="_blank" rel="noopener">doi:10.1109/JSTARS.2016.2560220</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://doi.org/10.1063/1.4940238" target="_blank" rel="noopener">Reconstructing three-dimensional reentrant cardiac electrical wave dynamics using data assimilation</a>
+              <p><strong>M. J. Hoffman</strong>, N. S. LaVigne, S. T. Scorse, F. H. Fenton, and E. M. Cherry (2016). <em>Chaos</em>, 26 (1), 013107. <a class="doi" href="https://doi.org/10.1063/1.4940238" target="_blank" rel="noopener">doi:10.1063/1.4940238</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2014</h3>
+          <ol reversed start="10" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://ieeexplore.ieee.org/document/6873232" target="_blank" rel="noopener">Feature Matching with an Adaptive Optical Sensor in a Ground Target Tracking System</a>
+              <p>Uzkent, B., <strong>M. J. Hoffman</strong>, A. Vodacek, and B. Chen (2014). <em>IEEE Sensors Journal</em>, 15 (1), 510–519. <a class="doi" href="https://doi.org/10.1109/JSEN.2014.2346152" target="_blank" rel="noopener">doi:10.1109/JSEN.2014.2346152</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2013</h3>
+          <ol reversed start="9" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://www.sciencedirect.com/science/article/pii/S0034425713001211" target="_blank" rel="noopener">Geospatial Interpolation of MODIS-Derived Salinity and Temperature in the Chesapeake Bay</a>
+              <p>Urquhart, E., <strong>M. J. Hoffman</strong>, R. R. Murphy, and B. F. Zaitchik (2013). <em>Remote Sensing of Environment</em>, 135, 167–177. <a class="doi" href="https://doi.org/10.1016/j.rse.2013.03.034" target="_blank" rel="noopener">doi:10.1016/j.rse.2013.03.034</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://rmets.onlinelibrary.wiley.com/doi/10.1002/qj.1990" target="_blank" rel="noopener">Identifying Martian atmospheric instabilities and their physical origins using bred vectors</a>
+              <p>Greybush, S. J., E. Kalnay, <strong>M. J. Hoffman</strong>, and R. J. Wilson (2013). <em>Quarterly Journal of the Royal Meteorological Society</em>, 139 (672), 639–653. <a class="doi" href="https://doi.org/10.1002/qj.1990" target="_blank" rel="noopener">doi:10.1002/qj.1990</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2012</h3>
+          <ol reversed start="7" class="pub-list">
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://doi.org/10.1175/JTECH-D-11-00126.1" target="_blank" rel="noopener">An advanced data assimilation system for the Chesapeake Bay: Performance evaluation</a>
+              <p><strong>M. J. Hoffman</strong>, T. Miyoshi, T. Haine, K. Ide, C. W. Brown, and R. Murtugudde (2012). <em>Journal of Atmospheric and Oceanic Technology</em>, 29 (10), 1542–1557. <a class="doi" href="https://doi.org/10.1175/JTECH-D-11-00126.1" target="_blank" rel="noopener">doi:10.1175/JTECH-D-11-00126.1</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://doi.org/10.1016/j.rse.2012.04.008" target="_blank" rel="noopener">Remotely Sensed Estimates of Surface Salinity in the Chesapeake Bay: A Statistical Approach</a>
+              <p>Urquhart, E., B. F. Zaitchik, <strong>M. J. Hoffman</strong>, S. Guikema, and E. F. Geiger (2012). <em>Remote Sensing of Environment</em>, 123, 522–531. <a class="doi" href="https://doi.org/10.1016/j.rse.2012.04.008" target="_blank" rel="noopener">doi:10.1016/j.rse.2012.04.008</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2012JE004097" target="_blank" rel="noopener">Ensemble Kalman Filter Data Assimilation of Thermal Emission Spectrometer Temperature Retrievals into a Mars GCM</a>
+              <p>Greybush, S. J., R. J. Wilson, R. N. Hoffman, <strong>M. J. Hoffman</strong>, T. Miyoshi, K. Ide, T. McConnochie, and E. Kalnay (2012). <em>Journal of Geophysical Research: Planets</em>, 117 (E11), E11008. <a class="doi" href="https://doi.org/10.1029/2012JE004097" target="_blank" rel="noopener">doi:10.1029/2012JE004097</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://doi.org/10.1016/j.icarus.2012.06.039" target="_blank" rel="noopener">Assessment of Mars Atmospheric Temperature Retrievals from the Thermal Emission Spectrometer Radiances</a>
+              <p><strong>M. J. Hoffman</strong>, J. Eluszkiewicz, D. Weisenstein, G. Uymin, and J.-L. Moncet (2012). <em>Icarus</em>, 220 (2), 1031–1039. <a class="doi" href="https://doi.org/10.1016/j.icarus.2012.06.039" target="_blank" rel="noopener">doi:10.1016/j.icarus.2012.06.039</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2010</h3>
+          <ol reversed start="3" class="pub-list">
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://doi.org/10.1016/j.icarus.2010.03.034" target="_blank" rel="noopener">An ensemble Kalman filter data assimilation system for the Martian atmosphere: Implementation and simulation experiments</a>
+              <p><strong>M. J. Hoffman</strong>, S. J. Greybush, R. J. Wilson, G. Gyarmati, R. N. Hoffman, E. Kalnay, K. Ide, E. Kostelich, T. Miyoshi, and I. Szunyogh (2010). <em>Icarus</em>, 209 (2), 470–481. <a class="doi" href="https://doi.org/10.1016/j.icarus.2010.03.034" target="_blank" rel="noopener">doi:10.1016/j.icarus.2010.03.034</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2009</h3>
+          <ol reversed start="2" class="pub-list">
+            <li class="accent-purple" data-topic="assimilation">
+              <a class="ptitle" href="https://doi.org/10.1029/2009GL037729" target="_blank" rel="noopener">Use of breeding to detect and explain instabilities in the global ocean</a>
+              <p><strong>M. J. Hoffman</strong>, E. Kalnay, J. A. Carton, and S. C. Yang (2009). <em>Geophysical Research Letters</em>, 36 (12), L12608. <a class="doi" href="https://doi.org/10.1029/2009GL037729" target="_blank" rel="noopener">doi:10.1029/2009GL037729</a></p>
+              <span class="tag">Data assimilation</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2004</h3>
+          <ol reversed start="1" class="pub-list">
+            <li class="accent-grey" data-topic="other">
+              <a class="ptitle" href="https://doi.org/10.1103/PhysRevA.70.062101" target="_blank" rel="noopener">Discrete phase space based on finite fields</a>
+              <p>Gibbons, K. S., <strong>M. J. Hoffman</strong>, and W. K. Wootters (2004). <em>Physical Review A</em>, 70 (6), 062101. <a class="doi" href="https://doi.org/10.1103/PhysRevA.70.062101" target="_blank" rel="noopener">doi:10.1103/PhysRevA.70.062101</a></p>
+              <span class="tag">Other</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="pub-section" aria-labelledby="book-chapters">
+        <h2 id="book-chapters">Book chapters</h2>
+        <div class="pub-year">
+          <h3>2025</h3>
+          <ol reversed start="2" class="pub-list">
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://www.sciencedirect.com/science/chapter/edited-volume/pii/B978012822324600013X" target="_blank" rel="noopener">Plastic input, transport, and fate in the ocean</a>
+              <p><strong>M. J. Hoffman</strong>, J. Daily, and A. C. Tyler (2025). In: Shumway, S.E. and J.E. Ward (eds) <em>Plastics in the Sea: Occurrence and Impacts</em>. Academic Press, pp. 137–160. <a class="doi" href="https://doi.org/10.1016/B978-0-12-822324-6.00013-X" target="_blank" rel="noopener">doi:10.1016/B978-0-12-822324-6.00013-X</a></p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2023</h3>
+          <ol reversed start="1" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://doi.org/10.1007/978-3-031-27986-7_20" target="_blank" rel="noopener">DDDAS-Based Remote Sensing</a>
+              <p><strong>M. J. Hoffman</strong>, A. Rangnekar, Z. Mulhollan, and A. Vodacek (2023). In: Darema, F., Blasch, E.P., Ravela, S., Aved, A.J. (eds) <em>Handbook of Dynamic Data Driven Applications Systems</em>. Springer, Cham. <a class="doi" href="https://doi.org/10.1007/978-3-031-27986-7_20" target="_blank" rel="noopener">doi:10.1007/978-3-031-27986-7_20</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="pub-section" aria-labelledby="peer-reviewed-conference">
+        <h2 id="peer-reviewed-conference">Peer-reviewed conference papers</h2>
+        <div class="pub-year">
+          <h3>2023</h3>
+          <ol reversed start="18" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://openaccess.thecvf.com/content/WACV2023/papers/Rangnekar_Semantic_Segmentation_With_Active_Semi-Supervised_Learning_WACV_2023_paper.pdf" target="_blank" rel="noopener">Semantic Segmentation with Active Semi-Supervised Learning</a>
+              <p>Rangnekar, A., C. Kanan, and <strong>M. J. Hoffman</strong> (2023). <em>2023 IEEE/CVF Winter Conference on Applications of Computer Vision</em>. <a class="doi" href="https://doi.org/10.1109/wacv56688.2023.00591" target="_blank" rel="noopener">doi:10.1109/wacv56688.2023.00591</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2022</h3>
+          <ol reversed start="17" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://arxiv.org/abs/2210.08403" target="_blank" rel="noopener">Semantic Segmentation with Active Semi-Supervised Representation Learning</a>
+              <p>Rangnekar, A., C. Kanan, and <strong>M. J. Hoffman</strong> (2022). <em>2022 British Machine Vision Conference</em>.</p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://doi.org/10.1007/978-3-031-52670-1_3" target="_blank" rel="noopener">Essential Properties of a Multimodal Hypersonic Object Detection and Tracking System</a>
+              <p>Mulhollan, Z., M. Gamarra, A. Vodacek, and <strong>M. J. Hoffman</strong> (2022). <em>DDDAS2022 Conference</em>, October 2022. <a class="doi" href="https://doi.org/10.1007/978-3-031-52670-1_3" target="_blank" rel="noopener">doi:10.1007/978-3-031-52670-1_3</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://doi.org/10.1007/978-3-031-52670-1_19" target="_blank" rel="noopener">SpecAL: Towards Active Learning for Semantic Segmentation of Hyperspectral Imagery</a>
+              <p>Rangnekar, A., E. Ientilucci, C. Kanan, and <strong>M. J. Hoffman</strong> (2022). <em>DDDAS2022 Conference</em>. <a class="doi" href="https://doi.org/10.1007/978-3-031-52670-1_19" target="_blank" rel="noopener">doi:10.1007/978-3-031-52670-1_19</a> <a href="https://aneesh3108.github.io/papers/DDDAS_2022__SpecAL.pdf" target="_blank" rel="noopener">Author PDF</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://openaccess.thecvf.com/content/CVPR2022W/PBVS/papers/Rangnekar_Semi-Supervised_Hyperspectral_Object_Detection_Challenge_Results_-_PBVS_2022_CVPRW_2022_paper.pdf" target="_blank" rel="noopener">Semi-supervised hyperspectral object detection challenge results — PBVS 2022</a>
+              <p>Rangnekar, A., Z. Mulhollan, A. Vodacek, <strong>M. J. Hoffman</strong>, et al. (2022). <em>CVPR Workshops</em>. <a class="doi" href="https://doi.org/10.1109/cvprw56347.2022.00054" target="_blank" rel="noopener">doi:10.1109/cvprw56347.2022.00054</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://drive.google.com/file/d/1kocRj2Ph_gXC4ZKPWluwODBoZPRbYLvQ/view" target="_blank" rel="noopener">On fine-grained micro-plastics classification — FGVC 2022</a>
+              <p>Rangnekar, A., C. Hong, C. Rochman, and <strong>M. J. Hoffman</strong> (2022). <em>CVPR Workshops</em>.</p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2021</h3>
+          <ol reversed start="12" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://doi.org/10.1007/978-3-030-68793-9_1" target="_blank" rel="noopener">Fine-Tuning for One-Look Regression Vehicle Counting in Low-Shot Aerial Datasets</a>
+              <p>Rangnekar, A., Y. Yao, <strong>M. J. Hoffman</strong>, and A. Divakaran (2021). <em>Pattern Recognition. ICPR International Workshops</em>, pp. 5–18. Springer. <a class="doi" href="https://doi.org/10.1007/978-3-030-68793-9_1" target="_blank" rel="noopener">doi:10.1007/978-3-030-68793-9_1</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2020</h3>
+          <ol reversed start="11" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://link.springer.com/chapter/10.1007/978-3-030-61725-7_39" target="_blank" rel="noopener">Occlusion Detection for Dynamic Adaptation</a>
+              <p>Mulhollan, Z., A. Rangnekar, A. Vodacek, and <strong>M. J. Hoffman</strong> (2020). <em>Dynamic Data Driven Application Systems</em>, pp. 337–344. Springer. <a class="doi" href="https://doi.org/10.1007/978-3-030-61725-7_39" target="_blank" rel="noopener">doi:10.1007/978-3-030-61725-7_39</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://link.springer.com/chapter/10.1007/978-3-030-61725-7_20" target="_blank" rel="noopener">Uncertainty Estimation for Semantic Segmentation of Hyperspectral Imagery</a>
+              <p>Rangnekar, A., E. Ientilucci, C. Kanan, and <strong>M. J. Hoffman</strong> (2020). <em>DDDAS 2020</em>, LNCS vol 12312. Springer. <a class="doi" href="https://doi.org/10.1007/978-3-030-61725-7_20" target="_blank" rel="noopener">doi:10.1007/978-3-030-61725-7_20</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://openaccess.thecvf.com/content_CVPRW_2020/html/w6/Mulhollan_Calibrated_Vehicle_Paint_Signatures_for_Simulating_Hyperspectral_Imagery_CVPRW_2020_paper.html" target="_blank" rel="noopener">Calibrated Vehicle Paint Signatures for Simulating Hyperspectral Imagery</a>
+              <p>Mulhollan, Z., A. Rangnekar, T. Bauch, <strong>M. J. Hoffman</strong>, and A. Vodacek (2020). <em>CVPR Workshops</em>, June 2020. <a class="doi" href="https://doi.org/10.1109/cvprw50498.2020.00063" target="_blank" rel="noopener">doi:10.1109/cvprw50498.2020.00063</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2019</h3>
+          <ol reversed start="8" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://ieeexplore.ieee.org/document/8921138" target="_blank" rel="noopener">Hyperspectral Video Processing on Resource-Constrained Platforms</a>
+              <p>Li, H., L. Pan, E. J. Lee, Z. Li, <strong>M. J. Hoffman</strong>, A. Vodacek, and S. S. Bhattacharyya (2019). <em>WHISPERS 2019</em>, Amsterdam. <a class="doi" href="https://doi.org/10.1109/WHISPERS.2019.8921138" target="_blank" rel="noopener">doi:10.1109/WHISPERS.2019.8921138</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://www.climatechange.ai/papers/icml2019/43.html" target="_blank" rel="noopener">Learning representations to predict landslide occurrences and detect illegal mining across multiple domains</a>
+              <p>Rangnekar, A. and <strong>M. J. Hoffman</strong> (2019). <em>ICML 2019</em>.</p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2017</h3>
+          <ol reversed start="6" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://ieeexplore.ieee.org/document/8014769/" target="_blank" rel="noopener">Aerial Vehicle Tracking by Adaptive Fusion of Hyperspectral Likelihood Maps</a>
+              <p>Uzkent, B., A. Rangnekar, and <strong>M. J. Hoffman</strong> (2017). <em>CVPR Workshop: Perception Beyond the Visible Spectrum</em>, July 2017. <a class="doi" href="https://doi.org/10.1109/cvprw.2017.35" target="_blank" rel="noopener">doi:10.1109/cvprw.2017.35</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2016</h3>
+          <ol reversed start="5" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://doi.org/10.1109/cvprw.2016.181" target="_blank" rel="noopener">Real-time Vehicle Tracking in Aerial Video using Hyperspectral Features</a>
+              <p>Uzkent, B., <strong>M. J. Hoffman</strong>, and A. Vodacek (2016). <em>CVPR Workshop: Moving Cameras Meet Video Surveillance</em>, June 2016. <a class="doi" href="https://doi.org/10.1109/cvprw.2016.181" target="_blank" rel="noopener">doi:10.1109/cvprw.2016.181</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2015</h3>
+          <ol reversed start="4" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://doi.org/10.1016/j.procs.2015.05.358" target="_blank" rel="noopener">Spectral Validation of Measurements in a Vehicle Tracking DDDAS</a>
+              <p>Uzkent, B., <strong>M. J. Hoffman</strong>, and A. Vodacek (2015). <em>Procedia Computer Science</em>, 51, pp. 2493–2502. <a class="doi" href="https://doi.org/10.1016/j.procs.2015.05.358" target="_blank" rel="noopener">doi:10.1016/j.procs.2015.05.358</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://doi.org/10.1117/12.2082266" target="_blank" rel="noopener">Efficient integration of spectral features for vehicle tracking utilizing an adaptive sensor</a>
+              <p>Uzkent, B., <strong>M. J. Hoffman</strong>, and A. Vodacek (2015). <em>Proc. SPIE 9407</em>, 940707. <a class="doi" href="https://doi.org/10.1117/12.2082266" target="_blank" rel="noopener">doi:10.1117/12.2082266</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2013</h3>
+          <ol reversed start="2" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://doi.org/10.1016/j.procs.2013.05.363" target="_blank" rel="noopener">Feature Matching and Adaptive Prediction Models in an Object Tracking DDDAS</a>
+              <p>Uzkent, B., <strong>M. J. Hoffman</strong>, A. Vodacek, J. P. Kerekes, and B. Chen (2013). <em>Procedia Computer Science</em>, 18, 1939–1948. <a class="doi" href="https://doi.org/10.1016/j.procs.2013.05.363" target="_blank" rel="noopener">doi:10.1016/j.procs.2013.05.363</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2012</h3>
+          <ol reversed start="1" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://www.sciencedirect.com/science/article/pii/S1877050912002463" target="_blank" rel="noopener">Adaptive optical sensing in an object tracking DDDAS</a>
+              <p>Vodacek, A., J. P. Kerekes, and <strong>M. J. Hoffman</strong> (2012). <em>Procedia Computer Science</em>, 9, 1159–1166. <a class="doi" href="https://doi.org/10.1016/j.procs.2012.04.125" target="_blank" rel="noopener">doi:10.1016/j.procs.2012.04.125</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="pub-section" aria-labelledby="conference">
+        <h2 id="conference">Other conference papers</h2>
+        <div class="pub-year">
+          <h3>2018</h3>
+          <ol reversed start="3" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <span class="ptitle">Design methods for hyperspectral video processing on resource-constrained platforms</span>
+              <p>H. Li, L. Pan, Z. Li, <strong>M. J. Hoffman</strong>, A. Vodacek, and S. S. Bhattacharyya (2018). <em>Proceedings of the Hyperspectral Imaging &amp; Applications Conference</em>, pp. 2, October 2018.</p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2015</h3>
+          <ol reversed start="2" class="pub-list">
+            <li class="accent-gold" data-topic="sensing">
+              <a class="ptitle" href="https://doi.org/10.1117/12.2177494" target="_blank" rel="noopener">Background image understanding and adaptive imaging for vehicle tracking</a>
+              <p>Uzkent, B., <strong>M. J. Hoffman</strong>, A. Vodacek, and B. Chen (2015). <em>Proc. SPIE 9460</em>, 94600F. <a class="doi" href="https://doi.org/10.1117/12.2177494" target="_blank" rel="noopener">doi:10.1117/12.2177494</a></p>
+              <span class="tag">Remote sensing</span>
+            </li>
+          </ol>
+        </div>
+        <div class="pub-year">
+          <h3>2014</h3>
+          <ol reversed start="1" class="pub-list">
+            <li class="accent-grey" data-topic="other">
+              <a class="ptitle" href="https://doi.org/10.1109/WNYIPW.2014.6999484" target="_blank" rel="noopener">3-D MRI Cardiac Segmentation using Graph Cuts</a>
+              <p>Uzkent, B., <strong>M. J. Hoffman</strong>, E. Cherry, and N. Cahill (2014). <em>Proc. IEEE Western New York Image Processing Workshop</em>, pp. 47–51. <a class="doi" href="https://doi.org/10.1109/WNYIPW.2014.6999484" target="_blank" rel="noopener">doi:10.1109/WNYIPW.2014.6999484</a></p>
+              <span class="tag">Other</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="pub-section" aria-labelledby="commentary">
+        <h2 id="commentary">Commentary and popular press</h2>
+        <div class="pub-year">
+          <h3>2018</h3>
+          <ol reversed start="1" class="pub-list">
+            <li class="accent-cyan" data-topic="plastics">
+              <a class="ptitle" href="https://theconversation.com/tons-of-plastic-trash-enter-the-great-lakes-every-year-where-does-it-go-100423" target="_blank" rel="noopener">Tons of plastic trash enter the Great Lakes every year — where does it go?</a>
+              <p><strong>M. J. Hoffman</strong> and A. C. Tyler (2018). <em>The Conversation</em>.</p>
+              <span class="tag">Plastic pollution</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -238,5 +628,38 @@
       <div class="fmeta">&copy; 2026 Matthew J. Hoffman &nbsp;&middot;&nbsp; <a href="mailto:mjhsma@rit.edu">mjhsma@rit.edu</a></div>
     </div>
   </footer>
+  <script>
+    // Topic filter. Without JavaScript the full list shows and the buttons stay hidden.
+    (function () {
+      var bar = document.querySelector('.filter'), buttons = bar.querySelectorAll('button');
+      var items = document.querySelectorAll('.pub-list > li'), status = document.getElementById('filter-status');
+      document.querySelectorAll('.pub-list').forEach(function (ol) {
+        Array.prototype.forEach.call(ol.children, function (li, i) { li.value = ol.start - i; });
+      });
+      function show(topic, announce) {
+        var n = 0, label = '';
+        items.forEach(function (li) { li.hidden = topic !== 'all' && li.dataset.topic !== topic; if (!li.hidden) n++; });
+        document.querySelectorAll('.pub-year, .pub-section').forEach(function (g) { g.hidden = !g.querySelector('li:not([hidden])'); });
+        buttons.forEach(function (b) {
+          var on = b.dataset.show === topic; b.setAttribute('aria-pressed', on);
+          if (on) label = b.firstChild.textContent.trim();
+        });
+        if (announce) status.textContent = 'Showing ' + n + ' publications: ' + label;
+      }
+      function fromHash() {
+        var m = /^#topic-([a-z]+)$/.exec(location.hash);
+        show(m && bar.querySelector("[data-show=\"" + m[1] + "\"]") ? m[1] : 'all');
+      }
+      buttons.forEach(function (b) {
+        var t = b.dataset.show;
+        b.querySelector('span').textContent = t === 'all' ? items.length : document.querySelectorAll('.pub-list > li[data-topic="' + t + '"]').length;
+        b.addEventListener('click', function () {
+          show(t, true); history.replaceState(null, '', t === 'all' ? location.pathname : '#topic-' + t);
+        });
+      });
+      window.addEventListener('hashchange', fromHash);
+      bar.hidden = false; fromHash();
+    })();
+  </script>
 </body>
 </html>
