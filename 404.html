@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page not found | Matthew J. Hoffman, Rochester Institute of Technology</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&amp;family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261211f">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <div>
+        <a class="name" href="/index.html">Matthew J. Hoffman</a>
+        <span class="role">Professor, School of Mathematics and Statistics, Rochester Institute of Technology</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/index.html">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/research.html">Research</a>
+        <a href="/pubs.html">Publications</a>
+        <a href="/press.html">Press</a>
+        <a href="/docs/mhoffman-cv.pdf" target="_blank" rel="noopener">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="wrap">
+        <h1>Page not found</h1>
+        <p class="lede">There is no page at this address. The site was rebuilt in 2026, so an older link may point to a page that has moved.</p>
+        <p class="lede" id="suggest" hidden>You may be looking for <a id="suggest-link" href="/"></a>.</p>
+      </div>
+    </div>
+
+    <div class="wrap page-body">
+      <ul class="profiles notfound">
+        <li><a href="/"><span>Home</span> <small>Research questions and recent news</small></a></li>
+        <li><a href="/research.html"><span>Research</span> <small>Plastic pollution, data assimilation, remote sensing</small></a></li>
+        <li><a href="/pubs.html"><span>Publications</span> <small>All papers, by year and topic</small></a></li>
+        <li><a href="/press.html"><span>Press</span> <small>News coverage and media contact</small></a></li>
+        <li><a href="/about.html"><span>About</span> <small>Biography and contact details</small></a></li>
+        <li><a href="/docs/mhoffman-cv.pdf" target="_blank" rel="noopener"><span>CV</span> <small>PDF</small></a></li>
+      </ul>
+      <p class="notfound-mail">Still can’t find it? Email <a href="mailto:mjhsma@rit.edu">mjhsma@rit.edu</a>.</p>
+    </div>
+  </main>
+
+  <script>
+    // Suggest the page an old address most likely meant. Without JavaScript the list above is enough.
+    (function () {
+      var p = location.pathname.toLowerCase(), guess = [
+        [/pub|paper|article/, "/pubs.html", "Publications"],
+        [/press|media|news|exhibit/, "/press.html", "Press"],
+        [/research|project|data|plastic|hyperspectral/, "/research.html", "Research"],
+        [/about|bio/, "/about.html", "About"],
+        [/cv|vita|resume/, "/docs/mhoffman-cv.pdf", "the CV"]
+      ];
+      for (var i = 0; i < guess.length; i++) {
+        if (guess[i][0].test(p)) {
+          var l = document.getElementById("suggest-link");
+          l.href = guess[i][1]; l.textContent = guess[i][2];
+          document.getElementById("suggest").hidden = false; return;
+        }
+      }
+    })();
+  </script>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <div class="fname">Matthew J. Hoffman</div>
+        School of Mathematics and Statistics<br>
+        Rochester Institute of Technology<br>
+        2302 Gosnell Hall, 85 Lomb Memorial Dr., Rochester, NY 14623
+      </div>
+      <div class="fmeta">&copy; 2026 Matthew J. Hoffman &nbsp;&middot;&nbsp; <a href="mailto:mjhsma@rit.edu">mjhsma@rit.edu</a></div>
+    </div>
+  </footer>
+</body>
+</html>
