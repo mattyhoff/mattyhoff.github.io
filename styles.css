@@ -87,6 +87,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--ink); tex
 .hero .wrap { display: grid; grid-template-columns: 1fr 480px; gap: 64px; align-items: center; padding-top: 64px; padding-bottom: 64px; }
 .hero h1 { font-size: clamp(40px, 5vw, 64px); line-height: 1.02; letter-spacing: -.01em; margin-bottom: 22px; }
 .lede { font-size: 21px; line-height: 1.5; max-width: 31em; margin-bottom: 26px; }
+.hero .lede + .roles { margin-top: -10px; }
 .contact { display: grid; grid-template-columns: auto 1fr; gap: 4px 18px; margin-bottom: 28px; font-variant-numeric: lining-nums; }
 .contact dt { color: var(--muted); }
 .contact .hint { color: var(--text); }
@@ -292,6 +293,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--ink); tex
   .hero .contact { order: 1; margin-bottom: 20px; }
   .hero .actions { order: 2; margin-bottom: 28px; }
   .hero .lede { order: 3; margin-bottom: 0; }
+  .hero .lede + .roles { order: 4; margin-top: 16px; }
   .hero .photo img { aspect-ratio: 4 / 3; }
   .lede, .prose p { font-size: 19px; }
   .news ul { grid-template-columns: 1fr; }
