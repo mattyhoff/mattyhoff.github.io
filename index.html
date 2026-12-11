@@ -17,7 +17,10 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <link rel="stylesheet" href="styles.css?v=20261210b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&amp;family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="styles.css?v=20261211">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -98,163 +101,158 @@
   </header>
 
   <main id="main">
-    <div class="hero-wrap">
-      <div class="wrap hero">
+    <section class="hero">
+      <div class="wrap">
         <div>
           <h1>Modeling microplastics in lakes and oceans</h1>
-          <p class="topics"><span>Plastic pollution fate and transport</span><span>Hydrodynamics</span><span>Data assimilation</span></p>
           <p class="lede">I build mathematical models to understand where plastic pollution goes in lakes and oceans, and develop data-assimilation methods that blend those models with observations. The same tools reach into lake and ocean hydrodynamics, hyperspectral remote sensing, and the electrical dynamics of the heart.</p>
           <dl class="contact">
-            <dt>Email</dt><dd class="with-hint"><a href="mailto:mjhsma@rit.edu">mjhsma@rit.edu</a> <span class="hint">Media inquiries welcome</span></dd>
-            <dt>Phone</dt><dd>(585) 475-4209</dd>
-            <dt>Office</dt><dd>2302 Gosnell Hall, School of Mathematics and Statistics</dd>
-          </dl>
+          <dt>Email</dt><dd class="with-hint"><a href="mailto:mjhsma@rit.edu">mjhsma@rit.edu</a> <span class="hint">Media inquiries welcome</span></dd>
+          <dt>Phone</dt><dd>(585) 475-4209</dd>
+          <dt>Office</dt><dd>2302 Gosnell Hall, School of Mathematics and Statistics</dd>
+        </dl>
           <div class="actions">
             <a class="btn btn--solid" href="mailto:mjhsma@rit.edu">Email me</a>
-            <a class="btn" href="research.html">See my research</a>
+            <a href="research.html">See my research</a>
           </div>
         </div>
         <div class="photo">
           <img src="hoffman-portrait-960.jpg"
                srcset="hoffman-portrait-640.jpg 640w, hoffman-portrait-960.jpg 960w, hoffman-portrait-1280.jpg 1280w, hoffman-portrait-1920.jpg 1920w"
                sizes="(max-width: 860px) calc(100vw - 40px), 480px" width="960" height="1074"
-               alt="Matthew J. Hoffman, Professor in the School of Mathematics and Statistics at Rochester Institute of Technology, standing in front of a world map showing plastic pollution data">
-        </div>
-      </div>
-
-      <section class="news" aria-labelledby="news-heading">
-        <div class="wrap">
-          <div class="news-head"><h2 id="news-heading">In the news</h2><a href="press.html">All press</a></div>
-          <!-- The three newest items from press.html; update both together. -->
-          <ul>
-            <li>
-              <a class="story" href="https://eeb.utoronto.ca/2026/11/on-the-move-whole-lake-experiment-reveals-where-microplastics-go/" target="_blank" rel="noopener">Whole-Lake Experiment Reveals Where Microplastics Go</a>
-              <span class="source">University of Toronto, November 2026. Also in the <a href="https://www.spokesman.com/stories/2026/nov/13/plastic-waste-in-the-great-lakes-could-be-coming-f/" target="_blank" rel="noopener" title="Chicago Tribune story, syndicated by the Spokesman-Review">Chicago Tribune</a></span>
-            </li>
-            <li>
-              <a class="story" href="https://www.rit.edu/news/rit-professor-expands-great-lakes-microplastics-research-georgian-bay" target="_blank" rel="noopener">Expanding Great Lakes Microplastics Research to Georgian Bay</a>
-              <span class="source">RIT, July 2026</span>
-            </li>
-            <li>
-              <a class="story" href="https://www.rit.edu/news/microplastics" target="_blank" rel="noopener">Tackling the Macro Problem of Microplastics</a>
-              <span class="source">RIT, April 2025</span>
-            </li>
-          </ul>
-        </div>
-      </section>
-    </div>
-
-    <section>
-      <div class="wrap">
-        <div class="sec-head"><h2>Research</h2><a href="research.html">All research</a></div>
-        <div class="themes">
-          <article class="card accent-cyan">
-            <div class="fig"><img src="great-lakes-density-800.png" srcset="great-lakes-density-800.png 800w, great-lakes-density-1200.png 1200w" sizes="(max-width: 860px) 100vw, 336px" width="800" height="554" loading="lazy" alt="Simulated plastic accumulation across the Great Lakes"></div>
-            <div class="body">
-              <h3>Plastic pollution: fate and transport</h3>
-              <p>Particle-transport models driven by lake and ocean currents estimate where plastic goes, from the first full budget for the Great Lakes to global marine reservoirs.</p>
-              <a class="more" href="research.html#plastics" aria-label="Read more about plastic pollution">Read more</a>
-            </div>
-          </article>
-          <article class="card accent-purple">
-            <div class="fig">
-              <svg viewBox="0 0 320 200" fill="none" stroke-linecap="round" role="img" aria-label="Schematic of the data assimilation cycle: ensemble forecasts spread apart over time, and at each update they are pulled back toward the observations">
-                <g font-family="Helvetica Neue, Helvetica, Roboto, Arial, sans-serif" font-size="11" fill="#67615a" stroke="none">
-                  <text x="38" y="22">Ensemble forecasts</text>
-                  <text x="160" y="22">Analysis</text>
-                  <text x="226" y="22">Observations</text>
-                  <text x="300" y="194" text-anchor="end">time</text>
-                  <text x="110" y="48" text-anchor="middle">update</text>
-                  <text x="200" y="48" text-anchor="middle">update</text>
-                  <text x="290" y="48" text-anchor="end">update</text>
-                </g>
-                <path d="M20 18 H34" stroke="#BFAEE6" stroke-width="2"/>
-                <path d="M140 18 H154" stroke="#7D55C7" stroke-width="3"/>
-                <g stroke="#1a1a1a" stroke-width="1.5"><path d="M216 13 V23"/><circle cx="216" cy="18" r="3" fill="#1a1a1a"/></g>
-                <g stroke="#D3CBEA" stroke-width="1" stroke-dasharray="3 4">
-                  <path d="M110 56 V172"/><path d="M200 56 V172"/><path d="M290 56 V172"/>
-                </g>
-                <path d="M20 176 H296" stroke="#A8A196" stroke-width="1.2"/>
-                <path d="M290 171 L298 176 L290 181" stroke="#A8A196" stroke-width="1.2"/>
-                <g stroke="#BFAEE6" stroke-width="2">
-                  <path d="M20 110 C 50 125, 75 60, 110 78"/>
-                  <path d="M20 110 C 50 128, 75 80, 110 100"/>
-                  <path d="M20 110 C 50 132, 75 105, 110 126"/>
-                  <path d="M110 94 C 140 72, 170 130, 200 118"/>
-                  <path d="M110 97 C 140 76, 170 155, 200 136"/>
-                  <path d="M110 100 C 140 80, 170 172, 200 154"/>
-                  <path d="M200 127 C 230 145, 260 65, 290 92"/>
-                  <path d="M200 130 C 230 150, 260 85, 290 108"/>
-                  <path d="M200 133 C 230 155, 260 110, 290 128"/>
-                </g>
-                <path d="M20 110 C 50 128, 75 78, 110 97 C 140 76, 170 150, 200 130 C 230 150, 260 85, 290 108" stroke="#7D55C7" stroke-width="3"/>
-                <g stroke="#1a1a1a" stroke-width="1.5">
-                  <path d="M110 87 V103"/><path d="M200 120 V136"/><path d="M290 97 V113"/>
-                </g>
-                <g fill="#1a1a1a" stroke="none">
-                  <circle cx="110" cy="95" r="3.5"/><circle cx="200" cy="128" r="3.5"/><circle cx="290" cy="105" r="3.5"/>
-                </g>
-              </svg>
-            </div>
-            <div class="body">
-              <h3>Data assimilation</h3>
-              <p>Ensemble methods that blend numerical models with observations, applied to lakes and estuaries, the Martian atmosphere, and the electrical dynamics of the heart.</p>
-              <a class="more" href="research.html#data-assimilation" aria-label="Read more about data assimilation">Read more</a>
-            </div>
-          </article>
-          <article class="card accent-gold">
-            <div class="fig"><img src="aerorit-campus-800.jpg" srcset="aerorit-campus-800.jpg 800w, aerorit-campus-1350.jpg 1350w" sizes="(max-width: 860px) 125vw, 425px" width="800" height="397" loading="lazy" alt="AeroRIT hyperspectral scene of the Rochester Institute of Technology campus"></div>
-            <div class="body">
-              <h3>Remote sensing</h3>
-              <p>Hyperspectral imaging to detect and track vehicles from the air, including the open AeroRIT benchmark now used across the imaging community.</p>
-              <a class="more" href="research.html#remote-sensing" aria-label="Read more about remote sensing">Read more</a>
-            </div>
-          </article>
+               alt="Matthew J. Hoffman, Professor in the School of Mathematics and Statistics at Rochester Institute of Technology, standing in front of a map of simulated plastic particles in Lakes Huron, Erie, and Ontario">
         </div>
       </div>
     </section>
 
-    <section class="band">
+    <section class="news" aria-labelledby="news-heading">
       <div class="wrap">
-        <div class="sec-head"><h2>Selected publications</h2><a href="pubs.html">All publications</a></div>
-        <ol class="selected">
+        <div class="news-head"><h2 id="news-heading">In the news</h2><a href="press.html">All press</a></div>
+        <!-- The three newest items from press.html; update both together. -->
+        <ul>
           <li>
-            <div class="ptitle"><a href="https://pubs.acs.org/doi/10.1021/acs.est.6c09040" target="_blank" rel="noopener">Microplastics Rapidly Sink and Beach in a Whole-Lake Experiment</a></div>
-            <div class="meta">C. M. Rochman, <strong>M. J. Hoffman</strong>, et al. &middot; <em>Environmental Science &amp; Technology</em> &middot; 2026</div>
+            <a class="story" href="https://eeb.utoronto.ca/2026/11/on-the-move-whole-lake-experiment-reveals-where-microplastics-go/" target="_blank" rel="noopener">Whole-Lake Experiment Reveals Where Microplastics Go</a>
+            <span class="source">University of Toronto, November 2026. Also in the <a href="https://www.spokesman.com/stories/2026/nov/13/plastic-waste-in-the-great-lakes-could-be-coming-f/" target="_blank" rel="noopener" title="Chicago Tribune story, syndicated by the Spokesman-Review">Chicago Tribune</a></span>
+          </li>
+          <li>
+            <a class="story" href="https://www.rit.edu/news/rit-professor-expands-great-lakes-microplastics-research-georgian-bay" target="_blank" rel="noopener">Expanding Great Lakes Microplastics Research to Georgian Bay</a>
+            <span class="source">RIT, July 2026</span>
+          </li>
+          <li>
+            <a class="story" href="https://www.rit.edu/news/microplastics" target="_blank" rel="noopener">Tackling the Macro Problem of Microplastics</a>
+            <span class="source">RIT, April 2025</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Research as three questions. Each selected paper sits under the question it answers, newest first. -->
+    <section class="question plastic accent-cyan">
+      <div class="wrap top">
+        <div>
+          <h2>Where does plastic go once it enters the water?</h2>
+          <p>In the Laurentian Great Lakes we produced the first full-system estimates of plastic input and floating mass, and later the first mass estimates through the water column and on the lake bottom.</p>
+          <p>We now extend these methods to the global ocean and to the processes (biofouling, settling, and beaching) that move plastic between compartments.</p>
+          <a class="more" href="research.html#plastics">More on plastic pollution</a>
+        </div>
+        <!-- great-lakes-map.png is avg_density_openw_all.png (shown whole on research.html) redrawn on a cyan scale. -->
+        <figure class="map">
+          <div class="lakes">
+            <img src="great-lakes-map.png" width="1454" height="999" loading="lazy" alt="Simulated average density of floating plastic particles across the Laurentian Great Lakes, with the highest accumulation in southern Lake Michigan and Lake Erie">
+            <span class="lake" aria-hidden="true" style="left:34%;top:20%">Lake Superior</span>
+            <span class="lake" aria-hidden="true" style="left:17.5%;top:74%">Lake Michigan</span>
+            <span class="lake" aria-hidden="true" style="left:61%;top:55%">Lake Huron</span>
+            <span class="lake" aria-hidden="true" style="left:82%;top:91%">Lake Erie</span>
+            <span class="lake" aria-hidden="true" style="left:85%;top:62%">Lake Ontario</span>
+          </div>
+          <figcaption><span>Simulated plastic accumulation across the Great Lakes</span><span class="scale">Lower <i></i> Higher</span></figcaption>
+        </figure>
+      </div>
+      <div class="wrap">
+        <ul class="papers">
+          <li>
+            <h3><a href="https://pubs.acs.org/doi/10.1021/acs.est.6c09040" target="_blank" rel="noopener">Microplastics Rapidly Sink and Beach in a Whole-Lake Experiment</a></h3>
+            <p class="meta">C. M. Rochman, <strong>M. J. Hoffman</strong>, et al. <em>Environmental Science &amp; Technology</em>, 2026</p>
             <p class="note">The first whole-lake experiment paper from the <a href="https://thepelasticproject.com/" target="_blank" rel="noopener">pELAstic project</a>, showing that microplastics added to a lake quickly leave the water column, sinking to the bottom and washing up on shorelines.</p>
           </li>
           <li>
-            <div class="ptitle"><a href="https://iopscience.iop.org/article/10.1088/2515-7620/ae76df" target="_blank" rel="noopener">How size-dependent settling can both bias and inform microplastics observations</a></div>
-            <div class="meta"><strong>M. J. Hoffman</strong> and M. H. DiBenedetto &middot; <em>Environmental Research Communications</em> &middot; 2026</div>
+            <h3><a href="https://iopscience.iop.org/article/10.1088/2515-7620/ae76df" target="_blank" rel="noopener">How size-dependent settling can both bias and inform microplastics observations</a></h3>
+            <p class="meta"><strong>M. J. Hoffman</strong> and M. H. DiBenedetto. <em>Environmental Research Communications</em>, 2026</p>
             <p class="note">Shows how particle settling skews microplastic sampling, and how that bias can be turned into information.</p>
           </li>
           <li>
-            <div class="ptitle"><a href="https://iopscience.iop.org/article/10.1088/1748-9326/abecbd" target="_blank" rel="noopener">Global simulations of marine plastic transport show plastic trapping in coastal zones</a></div>
-            <div class="meta">V. Onink, C. Jongedijk, <strong>M. J. Hoffman</strong>, E. van Sebille, and C. Laufkötter &middot; <em>Environmental Research Letters</em> &middot; 2021</div>
+            <h3><a href="https://iopscience.iop.org/article/10.1088/1748-9326/abecbd" target="_blank" rel="noopener">Global simulations of marine plastic transport show plastic trapping in coastal zones</a></h3>
+            <p class="meta">V. Onink, C. Jongedijk, <strong>M. J. Hoffman</strong>, E. van Sebille, and C. Laufkötter. <em>Environmental Research Letters</em>, 2021</p>
             <p class="note">Global simulations showing most floating plastic stays trapped near coastlines rather than drifting to open-ocean garbage patches.</p>
           </li>
           <li>
-            <div class="ptitle"><a href="https://ieeexplore.ieee.org/document/9079478" target="_blank" rel="noopener">AeroRIT: A new scene for hyperspectral image analysis</a></div>
-            <div class="meta">A. Rangnekar, N. Mokashi, E. J. Ientilucci, C. Kanan, and <strong>M. J. Hoffman</strong> &middot; <em>IEEE Transactions on Geoscience and Remote Sensing</em> &middot; 2020</div>
-            <p class="note">An openly released benchmark dataset now used across the hyperspectral imaging community.</p>
-          </li>
-          <li>
-            <div class="ptitle"><a href="https://www.sciencedirect.com/science/article/pii/S0025326X1630981X" target="_blank" rel="noopener">Inventory and transport of plastic debris in the Laurentian Great Lakes</a></div>
-            <div class="meta"><strong>M. J. Hoffman</strong> and E. Hittinger &middot; <em>Marine Pollution Bulletin</em> &middot; 2017</div>
+            <h3><a href="https://www.sciencedirect.com/science/article/pii/S0025326X1630981X" target="_blank" rel="noopener">Inventory and transport of plastic debris in the Laurentian Great Lakes</a></h3>
+            <p class="meta"><strong>M. J. Hoffman</strong> and E. Hittinger. <em>Marine Pollution Bulletin</em>, 2017</p>
             <p class="note">The first full-system plastic budget for the Great Lakes, estimating nearly 10,000 metric tons of plastic entering the lakes each year; widely covered in national media.</p>
           </li>
-        </ol>
+        </ul>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <div class="sec-head"><h2>Collaborations</h2></div>
-        <div class="collab">
-          <a href="https://www.rit.edu/plasticpollution/" target="_blank" rel="noopener"><img src="logo-rit-collaborative.png" width="1170" height="156" loading="lazy" alt="RIT Collaborative for Plastics and the Environment"></a>
-          <a href="https://thepelasticproject.com/" target="_blank" rel="noopener"><img src="logo-pelastic.png" width="1050" height="156" loading="lazy" alt="pELAstic Project"></a>
-          <a href="https://www.urmc.rochester.edu/environmental-medicine/lake-ontario-microplastics-center" target="_blank" rel="noopener"><img src="logo-lomp.png" width="432" height="156" loading="lazy" alt="Lake Ontario Microplastics Center"></a>
+    <div class="wrap pair">
+      <article class="question accent-purple">
+        <h2>How do you forecast something you can only partly measure?</h2>
+        <div class="fig">
+          <svg viewBox="0 0 520 260" fill="none" stroke-linecap="round" role="img" aria-label="Schematic of the data assimilation cycle: ensemble forecasts spread apart over time, and at each update they are pulled back toward the observations">
+      <g stroke="#8F877D" stroke-width="2" stroke-dasharray="0.1 7"><path d="M180 44V226"/><path d="M335 44V226"/><path d="M490 44V226"/></g>
+      <g stroke="#A084D8" stroke-width="2.5">
+        <path d="M14 140C70 160 115 52 180 78"/><path d="M14 140C70 166 115 88 180 114"/><path d="M14 140C70 174 115 136 180 166"/>
+        <path d="M180 108C232 72 284 168 335 150"/><path d="M180 113C232 80 284 210 335 182"/><path d="M180 118C232 88 284 238 335 212"/>
+        <path d="M335 166C387 196 438 60 490 104"/><path d="M335 171C387 206 438 94 490 130"/><path d="M335 176C387 214 438 138 490 164"/></g>
+      <path d="M14 140C70 166 115 84 180 113C232 80 284 202 335 171C387 206 438 92 490 128" stroke="#7D55C7" stroke-width="4"/>
+      <g fill="#1a1a1a"><circle cx="180" cy="110" r="6"/><circle cx="335" cy="168" r="6"/><circle cx="490" cy="124" r="6"/></g>
+      <g stroke="#1a1a1a" stroke-width="2"><path d="M180 96V124"/><path d="M335 154V182"/><path d="M490 110V138"/></g>
+      <g font-size="17" fill="#33302c">
+        <path d="M4 14H30" stroke="#A084D8" stroke-width="2.5"/><text x="38" y="20">Ensemble forecasts</text>
+        <path d="M212 14H238" stroke="#7D55C7" stroke-width="4"/><text x="246" y="20">Analysis</text>
+        <circle cx="350" cy="14" r="6" fill="#1a1a1a"/><text x="364" y="20">Observations</text>
+        <text x="14" y="250">time</text></g>
+      <path d="M54 245H506M498 239L506 245L498 251" stroke="#8F877D" stroke-width="1.5"/>
+    </svg>
         </div>
+        <div>
+          <p>I develop data-assimilation methods: techniques that optimally blend numerical models with real observations to estimate and forecast a system's state. The same ensemble Kalman filtering framework carries across strikingly different systems, from lakes and estuaries to the Martian atmosphere and the electrical dynamics of the heart.</p>
+          <p><a class="more" href="research.html#data-assimilation">More on data assimilation</a></p>
+          <ul class="papers papers--one">
+          <li>
+            <h3><a href="https://doi.org/10.1063/1.4940238" target="_blank" rel="noopener">Reconstructing three-dimensional reentrant cardiac electrical wave dynamics using data assimilation</a></h3>
+            <p class="meta"><strong>M. J. Hoffman</strong>, N. S. LaVigne, S. T. Scorse, F. H. Fenton, and E. M. Cherry. <em>Chaos</em>, 2016</p>
+            <p class="note">Shows how techniques used in weather forecasting can reconstruct three-dimensional electrical waves in the heart from surface observations, tested with simulated data.</p>
+          </li>
+          </ul>
+        </div>
+      </article>
+      <article class="question accent-gold">
+        <h2>How do you follow a moving vehicle from the air?</h2>
+        <div class="fig"><img src="aerorit-campus-800.jpg" srcset="aerorit-campus-800.jpg 800w, aerorit-campus-1350.jpg 1350w" sizes="(max-width: 860px) 100vw, 532px" width="800" height="397" loading="lazy" alt="AeroRIT hyperspectral scene of the Rochester Institute of Technology campus"></div>
+        <div>
+          <p>With collaborators in RIT's imaging science community, I work on hyperspectral remote sensing, using the full spectral signature of every pixel to detect and track moving vehicles from the air, even through occlusion or among near-identical look-alikes.</p>
+          <p><a class="more" href="research.html#remote-sensing">More on remote sensing</a></p>
+          <ul class="papers papers--one">
+          <li>
+            <h3><a href="https://ieeexplore.ieee.org/document/9079478" target="_blank" rel="noopener">AeroRIT: A new scene for hyperspectral image analysis</a></h3>
+            <p class="meta">A. Rangnekar, N. Mokashi, E. J. Ientilucci, C. Kanan, and <strong>M. J. Hoffman</strong>. <em>IEEE Transactions on Geoscience and Remote Sensing</em>, 2020</p>
+            <p class="note">An openly released benchmark dataset now used across the hyperspectral imaging community.</p>
+          </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+    <p class="wrap all-pubs"><a class="more" href="pubs.html">All publications</a></p>
+
+    <section class="partners">
+      <div class="wrap">
+        <h2>Collaborations</h2>
+        <div class="collab">
+        <a href="https://www.rit.edu/plasticpollution/" target="_blank" rel="noopener"><img src="logo-rit-collaborative.png" width="1170" height="156" loading="lazy" alt="RIT Collaborative for Plastics and the Environment"></a>
+        <a href="https://thepelasticproject.com/" target="_blank" rel="noopener"><img src="logo-pelastic.png" width="1050" height="156" loading="lazy" alt="pELAstic Project"></a>
+        <a href="https://www.urmc.rochester.edu/environmental-medicine/lake-ontario-microplastics-center" target="_blank" rel="noopener"><img src="logo-lomp.png" width="432" height="156" loading="lazy" alt="Lake Ontario Microplastics Center"></a>
+      </div>
       </div>
     </section>
   </main>
