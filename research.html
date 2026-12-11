@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&amp;family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap">
-  <link rel="stylesheet" href="styles.css?v=20261211b">
+  <link rel="stylesheet" href="styles.css?v=20261211c">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -48,215 +48,256 @@
       </div>
     </div>
 
-    <div class="wrap page-body">
-
-      <!-- ================= Plastic pollution ================= -->
-      <div class="topic-head accent-cyan" id="plastics"><h2>Plastic pollution: fate and transport</h2></div>
-
-      <div class="overview">
-        <figure>
-          <img src="great-lakes-density-800.png"
-               srcset="great-lakes-density-800.png 800w, great-lakes-density-1200.png 1200w"
-               sizes="(max-width: 860px) 100vw, 400px"
-               width="800" height="554" style="height:auto;"
-               alt="Simulated average density of floating plastic particles across the Laurentian Great Lakes, with the highest accumulation in southern Lake Michigan and Lake Erie">
-          <figcaption>Simulated plastic accumulation across the Great Lakes.</figcaption>
-        </figure>
-        <div class="text">
-          <p>
-            Most of my group's work uses particle-transport models driven by operational ocean
-            and lake currents to simulate where plastic goes once it enters the water. In the
-            Laurentian Great Lakes we produced the first full-system estimates of plastic input
-            and floating mass, and later the first mass estimates through the water column and on
-            the lake bottom. We now extend these methods to the global ocean and to the processes —
-            biofouling, settling, and beaching — that move plastic between compartments.
-          </p>
-          <p class="key-papers">Key papers:
-            <a href="https://www.sciencedirect.com/science/article/pii/S0025326X1630981X" target="_blank" rel="noopener">Great Lakes inventory (2017)</a> &nbsp;·&nbsp;
-            <a href="https://www.sciencedirect.com/science/article/abs/pii/S0025326X20301429" target="_blank" rel="noopener">3D transport in Lake Erie (2020)</a> &nbsp;·&nbsp;
-            <a href="https://iopscience.iop.org/article/10.1088/1748-9326/abecbd" target="_blank" rel="noopener">global coastal trapping (2021)</a> &nbsp;·&nbsp;
-            <a href="https://iopscience.iop.org/article/10.1088/1748-9326/ae74e5/meta" target="_blank" rel="noopener">global marine reservoirs (2026)</a>
-          </p>
+    <!-- Three questions, worded as on index.html. Each has a tinted opening band, then its projects. -->
+    <section class="topic accent-cyan" id="plastics" aria-labelledby="q1">
+      <div class="question plastic">
+        <div class="wrap top">
+          <div>
+            <h2 id="q1">Where does plastic go once it enters the water?</h2>
+            <p>Most of my group's work uses particle-transport models driven by operational ocean and lake currents to simulate where plastic goes once it enters the water. In the Laurentian Great Lakes we produced the first full-system estimates of plastic input and floating mass, and later the first mass estimates through the water column and on the lake bottom.</p>
+            <p>We now extend these methods to the global ocean and to the processes (biofouling, settling, and beaching) that move plastic between compartments.</p>
+          </div>
+          <figure class="map">
+            <div class="lakes">
+              <img src="great-lakes-map.png" width="1454" height="999" alt="Simulated average density of floating plastic particles across the Laurentian Great Lakes, with the highest accumulation in southern Lake Michigan and Lake Erie">
+              <span class="lake" aria-hidden="true" style="left:34%;top:20%">Lake Superior</span>
+              <span class="lake" aria-hidden="true" style="left:17.5%;top:74%">Lake Michigan</span>
+              <span class="lake" aria-hidden="true" style="left:61%;top:55%">Lake Huron</span>
+              <span class="lake" aria-hidden="true" style="left:82%;top:91%">Lake Erie</span>
+              <span class="lake" aria-hidden="true" style="left:85%;top:62%">Lake Ontario</span>
+            </div>
+            <figcaption><span>Simulated plastic accumulation across the Great Lakes (<a href="great-lakes-density-1200.png">original figure</a>)</span><span class="scale">Lower <i></i> Higher</span></figcaption>
+          </figure>
         </div>
       </div>
+      <div class="wrap">
+        <ul class="papers">
+          <li>
+            <h3><a href="https://iopscience.iop.org/article/10.1088/1748-9326/ae74e5/meta" target="_blank" rel="noopener">Comparison of inventories of plastic in different global marine reservoirs</a></h3>
+            <p class="meta">X. Zhu, K. L. Law, and <strong>M. J. Hoffman</strong>. <em>Environmental Research Letters</em>, 2026</p>
+          </li>
+          <li>
+            <h3><a href="https://iopscience.iop.org/article/10.1088/1748-9326/abecbd" target="_blank" rel="noopener">Global simulations of marine plastic transport show plastic trapping in coastal zones</a></h3>
+            <p class="meta">V. Onink, C. Jongedijk, <strong>M. J. Hoffman</strong>, E. van Sebille, and C. Laufkötter. <em>Environmental Research Letters</em>, 2021</p>
+            <p class="note">Global simulations showing most floating plastic stays trapped near coastlines rather than drifting to open-ocean garbage patches.</p>
+          </li>
+          <li>
+            <h3><a href="https://www.sciencedirect.com/science/article/abs/pii/S0025326X20301429" target="_blank" rel="noopener">Modeling the three-dimensional transport and distribution of multiple microplastic polymer types in Lake Erie</a></h3>
+            <p class="meta">J. Daily and <strong>M. J. Hoffman</strong>. <em>Marine Pollution Bulletin</em>, 2020</p>
+          </li>
+          <li>
+            <h3><a href="https://www.sciencedirect.com/science/article/pii/S0025326X1630981X" target="_blank" rel="noopener">Inventory and transport of plastic debris in the Laurentian Great Lakes</a></h3>
+            <p class="meta"><strong>M. J. Hoffman</strong> and E. Hittinger. <em>Marine Pollution Bulletin</em>, 2017</p>
+            <p class="note">The first full-system plastic budget for the Great Lakes, estimating nearly 10,000 metric tons of plastic entering the lakes each year; widely covered in national media.</p>
+          </li>
+        </ul>
 
-      <div class="project-card">
-        <div class="project-card__tag">2016&ndash;Present &nbsp;&middot;&nbsp; Great Lakes</div>
-        <h3>Great Lakes Transport Simulations</h3>
-        <p>Using currents from NOAA's operational forecast models, we simulate the input and
-        transport of plastic pollution through the Great Lakes. Along with Ph.D. student Juliette
-        Daily, we <a href="https://www.sciencedirect.com/science/article/abs/pii/S0025326X20301429" target="_blank" rel="noopener">published</a>
-        the first full water-column and deposition mass estimates in the Great Lakes. We are
-        currently modeling biofouling and beaching/deposition in collaboration with
-        <a href="https://christytyler.weebly.com/" target="_blank" rel="noopener">Christy Tyler</a>,
-        <a href="https://www.rit.edu/directory/ncesch-nathan-eddingsaas" target="_blank" rel="noopener">Nathan Eddingsaas</a>,
-        <a href="https://people.rit.edu/aohsbi/" target="_blank" rel="noopener">Andre Hudson</a>, and
-        <a href="https://people.rit.edu/~swdeme/index.html" target="_blank" rel="noopener">Steven Day</a>.
-        Supported by NOAA/NY SeaGrant.</p>
-        <p>Simulated plastic particles entering and moving through Lake Erie (2009):</p>
-        <div class="embed"><iframe src="https://www.youtube.com/embed/VrySaUqbtV4" allowfullscreen loading="lazy" title="Lake Erie plastic pollution simulation"></iframe></div>
-        <p>Notice how particles accumulate along the US shore driven by prevailing currents. Strong
-        wind events disrupt gyre-based clustering, preventing the "garbage patches" seen in the open
-        ocean.</p>
-        <p>Simulated plastic particles entering and moving through Lake Michigan (2009):</p>
-        <div class="embed"><iframe src="https://www.youtube.com/embed/W1_8EjafAew" allowfullscreen loading="lazy" title="Lake Michigan plastic pollution simulation"></iframe></div>
-        <p>If using results from this study, please cite: M.J. Hoffman and E. Hittinger. 2017.
-        Inventory and transport of plastic debris in the Laurentian Great Lakes.
-        <em>Marine Pollution Bulletin</em>.</p>
-        <div class="actions">
-          <a href="http://www.rit.edu/news/story.php?id=58860" target="_blank" rel="noopener" class="btn btn--sm">Press Release</a>
-          <a href="docs/Hoffman_plastic_MPB_preprint.pdf" target="_blank" rel="noopener" class="btn btn--sm">Preprint</a>
+        <article class="story story--project">
+          <h3>Great Lakes Transport Simulations</h3>
+          <div class="story__by">
+            <p>2016&ndash;Present</p>
+            <ul>
+              <li><a href="docs/Hoffman_plastic_MPB_preprint.pdf">2017 paper (free PDF)</a></li>
+              <li><a href="https://www.rit.edu/news/researchers-study-plastic-pollution-great-lakes?id=58860" target="_blank" rel="noopener">RIT press release</a></li>
+            </ul>
+          </div>
+          <div class="story__text">
+            <p>Using currents from NOAA's operational forecast models, we simulate the input and transport of plastic pollution through the Great Lakes. Along with Ph.D. student Juliette Daily, we published the <a href="https://www.sciencedirect.com/science/article/abs/pii/S0025326X20301429" target="_blank" rel="noopener">first full water-column and deposition mass estimates in the Great Lakes</a>. We are currently modeling biofouling and beaching/deposition in collaboration with <a href="https://christytyler.weebly.com/" target="_blank" rel="noopener">Christy Tyler</a>, <a href="https://www.rit.edu/directory/ncesch-nathan-eddingsaas" target="_blank" rel="noopener">Nathan Eddingsaas</a>, <a href="https://people.rit.edu/aohsbi/" target="_blank" rel="noopener">Andre Hudson</a>, and <a href="https://people.rit.edu/~swdeme/index.html" target="_blank" rel="noopener">Steven Day</a>. Supported by NOAA/NY Sea Grant.</p>
+            <div class="videos">
+              <figure>
+                <div class="embed"><iframe src="https://www.youtube.com/embed/VrySaUqbtV4" allowfullscreen loading="lazy" title="Lake Erie plastic pollution simulation"></iframe></div>
+                <figcaption>Simulated plastic particles entering and moving through Lake Erie (2009). Notice how particles accumulate along the US shore driven by prevailing currents. Strong wind events disrupt gyre-based clustering, preventing the "garbage patches" seen in the open ocean.</figcaption>
+              </figure>
+              <figure>
+                <div class="embed"><iframe src="https://www.youtube.com/embed/W1_8EjafAew" allowfullscreen loading="lazy" title="Lake Michigan plastic pollution simulation"></iframe></div>
+                <figcaption>Simulated plastic particles entering and moving through Lake Michigan (2009).</figcaption>
+              </figure>
+            </div>
+            <p class="fine">If using results from this study, please cite: M.J. Hoffman and E. Hittinger. 2017. Inventory and transport of plastic debris in the Laurentian Great Lakes. <em>Marine Pollution Bulletin</em>.</p>
+          </div>
+        </article>
+
+        <article class="story story--project">
+          <h3>pELAstic Project</h3>
+          <div class="story__by">
+            <p>2019&ndash;Present</p>
+            <ul>
+              <li><a href="https://thepelasticproject.com/" target="_blank" rel="noopener">Project website</a></li>
+              <li><a href="https://doi.org/10.1021/acs.est.6c09040" target="_blank" rel="noopener">Whole-lake paper (2026)</a></li>
+            </ul>
+          </div>
+          <div class="story__text">
+            <p>The pELAstic Project is a multi-institutional study of the fate, transport, and effects of microplastics in freshwater ecosystems, based at the IISD Experimental Lakes Area (ELA) in northwestern Ontario. Led by Chelsea Rochman, the project runs controlled in-lake mesocosm and whole-lake experiments. I am part of the core team of PIs, and my group leads the transport modeling that links where microplastics are added to where they end up in the water column, sediment, and food web.</p>
+          </div>
+        </article>
+
+        <article class="story story--project">
+          <h3>Lake Ontario Microplastics Center (LOMP)</h3>
+          <div class="story__by">
+            <p>2024&ndash;Present</p>
+            <ul>
+              <li><a href="https://www.urmc.rochester.edu/environmental-medicine/lake-ontario-microplastics-center" target="_blank" rel="noopener">Center website</a></li>
+            </ul>
+          </div>
+          <div class="story__text">
+            <p>LOMP is a hub for research, translation, and engagement on how microplastics affect human health in the Great Lakes region — one of several centers funded by the National Science Foundation and the National Institute of Environmental Health Sciences. Jointly hosted by the University of Rochester and RIT, it studies how plastics circulate through Great Lakes ecosystems and reach people. I am a co-principal investigator, contributing the physical transport and exposure modeling.</p>
+          </div>
+        </article>
+
+        <p class="section-links"><a class="more" href="press.html#plastics">Plastic pollution in the news</a><a class="more" href="pubs.html">All publications</a></p>
+      </div>
+    </section>
+
+    <section class="topic accent-purple" id="data-assimilation" aria-labelledby="q2">
+      <div class="question band">
+        <div class="wrap">
+          <div>
+            <h2 id="q2">How do you forecast something you can only partly measure?</h2>
+            <p>I develop data-assimilation methods — techniques that optimally blend numerical models with real observations to estimate and forecast a system's state. Their power is in their generality: the same ensemble Kalman filtering framework carries across strikingly different systems, from lakes and estuaries to the Martian atmosphere and the electrical dynamics of the heart. The hydrodynamic estimates from this work also drive my group's plastic-transport modeling.</p>
+          </div>
+          <figure>
+            <svg viewBox="0 0 520 260" fill="none" stroke-linecap="round" role="img" aria-label="Schematic of the data assimilation cycle: ensemble forecasts spread apart over time, and at each update they are pulled back toward the observations">
+      <g stroke="#8F877D" stroke-width="2" stroke-dasharray="0.1 7"><path d="M180 44V226"/><path d="M335 44V226"/><path d="M490 44V226"/></g>
+      <g stroke="#A084D8" stroke-width="2.5">
+        <path d="M14 140C70 160 115 52 180 78"/><path d="M14 140C70 166 115 88 180 114"/><path d="M14 140C70 174 115 136 180 166"/>
+        <path d="M180 108C232 72 284 168 335 150"/><path d="M180 113C232 80 284 210 335 182"/><path d="M180 118C232 88 284 238 335 212"/>
+        <path d="M335 166C387 196 438 60 490 104"/><path d="M335 171C387 206 438 94 490 130"/><path d="M335 176C387 214 438 138 490 164"/></g>
+      <path d="M14 140C70 166 115 84 180 113C232 80 284 202 335 171C387 206 438 92 490 128" stroke="#7D55C7" stroke-width="4"/>
+      <g fill="#1a1a1a"><circle cx="180" cy="110" r="6"/><circle cx="335" cy="168" r="6"/><circle cx="490" cy="124" r="6"/></g>
+      <g stroke="#1a1a1a" stroke-width="2"><path d="M180 96V124"/><path d="M335 154V182"/><path d="M490 110V138"/></g>
+      <g font-size="17" fill="#33302c">
+        <path d="M4 14H30" stroke="#A084D8" stroke-width="2.5"/><text x="38" y="20">Ensemble forecasts</text>
+        <path d="M212 14H238" stroke="#7D55C7" stroke-width="4"/><text x="246" y="20">Analysis</text>
+        <circle cx="350" cy="14" r="6" fill="#1a1a1a"/><text x="364" y="20">Observations</text>
+        <text x="14" y="250">time</text></g>
+      <path d="M54 245H506M498 239L506 245L498 251" stroke="#8F877D" stroke-width="1.5"/>
+    </svg>
+            <figcaption>Ensemble forecasts spread apart over time. At each update they are pulled back toward the observations.</figcaption>
+          </figure>
         </div>
       </div>
+      <div class="wrap">
+        <article class="story story--project">
+          <h3>Great Lakes Circulation &amp; Transport</h3>
+          <div class="story__by">
+            <p>2016&ndash;Present</p>
+            <ul>
+              <li><a href="https://www.sciencedirect.com/science/article/pii/S0380133026000468" target="_blank" rel="noopener">Lake Erie paper (2026)</a></li>
+            </ul>
+          </div>
+          <div class="story__text">
+            <p>High-resolution circulation modeling of the Great Lakes with FVCOM, combined with ensemble data assimilation, to improve estimates of currents, thermal structure, and transient features in Lake Erie and beyond. These circulation fields are what drive the plastic-transport simulations above.</p>
+          </div>
+        </article>
 
-      <div class="project-card">
-        <div class="project-card__tag">2019&ndash;Present &nbsp;&middot;&nbsp; ELA / Microplastics</div>
-        <h3>pELAstic Project</h3>
-        <p>The <a href="https://thepelasticproject.com/" target="_blank" rel="noopener">pELAstic Project</a>
-        is a multi-institutional study of the fate, transport, and effects of microplastics in
-        freshwater ecosystems, based at the IISD Experimental Lakes Area (ELA) in northwestern
-        Ontario. Led by Chelsea Rochman, the project runs controlled in-lake mesocosm and
-        whole-lake experiments. I am part of the core team of PIs, and my group leads the
-        transport modeling that links where microplastics are added to where they end up in the
-        water column, sediment, and food web.</p>
-        <div class="actions">
-          <a href="https://thepelasticproject.com/" target="_blank" rel="noopener" class="btn btn--solid btn--sm">Project Site ↗</a>
+        <article class="story story--project">
+          <h3>Cardiac Electrical Dynamics</h3>
+          <div class="story__by">
+            <p>2016&ndash;Present</p>
+            <ul>
+              <li><a href="https://doi.org/10.1063/1.4940238" target="_blank" rel="noopener">Reentrant waves (2016)</a></li>
+              <li><a href="https://doi.org/10.1098/rsta.2019.0388" target="_blank" rel="noopener">Sensitivity study (2020)</a></li>
+            </ul>
+          </div>
+          <div class="story__text">
+            <p>In collaboration with cardiac modelers, I apply the same data-assimilation ideas to the heart — reconstructing three-dimensional electrical wave dynamics, including the reentrant waves that underlie dangerous arrhythmias, from limited surface measurements. It is a striking case of methods built for weather and ocean forecasting transferring to an entirely different physical system.</p>
+          </div>
+        </article>
+
+        <article class="story story--project">
+          <h3>Chesapeake Bay Forecasting</h3>
+          <div class="story__by">
+            <p>2009&ndash;2013</p>
+            <ul>
+              <li><a href="https://doi.org/10.1175/JTECH-D-11-00126.1" target="_blank" rel="noopener">Chesapeake paper (2012)</a></li>
+            </ul>
+          </div>
+          <div class="story__text">
+            <p>I built an ensemble Kalman filter data-assimilation system for the Chesapeake Bay operational forecast model, assimilating in situ and satellite observations — including sea-surface temperature and salinity — to improve estimates of the estuary's circulation and thermal structure.</p>
+          </div>
+        </article>
+
+        <article class="story story--project">
+          <h3>Martian Atmosphere Reanalysis</h3>
+          <div class="story__by">
+            <p>2009&ndash;2019</p>
+            <ul>
+              <li><a href="https://doi.org/10.1002/gdj3.77" target="_blank" rel="noopener">EMARS paper (2019)</a></li>
+            </ul>
+          </div>
+          <div class="story__text">
+            <p>With collaborators, I applied ensemble Kalman filtering to spacecraft observations of the Martian atmosphere to produce EMARS, a multi-year reanalysis of Mars weather, and to study the atmospheric instabilities that drive it — demonstrating that terrestrial data-assimilation methods extend to other planets.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="topic accent-gold" id="remote-sensing" aria-labelledby="q3">
+      <div class="question band">
+        <div class="wrap">
+          <div>
+            <h2 id="q3">How do you follow a moving vehicle from the air?</h2>
+            <p>With collaborators in RIT's imaging science community, I work on hyperspectral remote sensing — using the full spectral signature of every pixel to detect and track moving vehicles from the air, even through occlusion or among near-identical look-alikes. We have released open benchmark datasets, including AeroRIT, that are now widely used across the hyperspectral imaging community.</p>
+          </div>
+          <figure>
+            <img src="aerorit-campus-800.jpg" srcset="aerorit-campus-800.jpg 800w, aerorit-campus-1350.jpg 1350w" sizes="(max-width: 860px) 100vw, 528px" width="800" height="397" loading="lazy" alt="AeroRIT hyperspectral scene of the Rochester Institute of Technology campus">
+            <figcaption>The AeroRIT scene: RIT's campus from an altitude of approximately 5,000 feet.</figcaption>
+          </figure>
         </div>
       </div>
+      <div class="wrap">
+        <article class="story story--project">
+          <h3>AeroRIT</h3>
+          <div class="story__by">
+            <p>2020</p>
+            <ul>
+              <li><a href="https://github.com/aneesh3108/AeroRIT" target="_blank" rel="noopener">Dataset</a></li>
+              <li><a href="https://ieeexplore.ieee.org/document/9079478" target="_blank" rel="noopener">AeroRIT paper (2020)</a></li>
+            </ul>
+          </div>
+          <div class="story__text">
+            <p>AeroRIT is a semantic segmentation dataset collected with a hyperspectral sensor over the Rochester Institute of Technology campus. The scene was captured from a Headwall Photonics Micro Hyperspec E-Series CMOS sensor at an altitude of approximately 5,000 feet (0.4m GSD). Semantic map pixels were labelled by Aneesh Rangnekar using individual hyperspectral signatures and geo-registered RGB images as references.</p>
+            <p class="fine">If using results from this study, please cite: Rangnekar, A., Mokashi, N., Ientilucci, E. J., Kanan, C., &amp; Hoffman, M. J. (2020). AeroRIT: A New Scene for Hyperspectral Image Analysis. <em>IEEE Transactions on Geoscience and Remote Sensing</em>, 58(11), 8116–8124. doi:10.1109/TGRS.2020.2987199</p>
+            <p class="fine">Thanks to the Air Force Office of Scientific Research for supporting this work through the DDDAS program.</p>
+          </div>
+        </article>
 
-      <div class="project-card">
-        <div class="project-card__tag">2024&ndash;Present &nbsp;&middot;&nbsp; Great Lakes / Human Health</div>
-        <h3>Lake Ontario Microplastics Center (LOMP)</h3>
-        <p>LOMP is a hub for research, translation, and engagement on how microplastics affect human
-        health in the Great Lakes region — one of several centers funded by the National Science
-        Foundation and the National Institute of Environmental Health Sciences. Jointly hosted by the
-        University of Rochester and RIT, it studies how plastics circulate through Great Lakes
-        ecosystems and reach people. I am a co-principal investigator, contributing the physical transport and
-        exposure modeling.</p>
-        <div class="actions">
-          <a href="https://www.urmc.rochester.edu/environmental-medicine/lake-ontario-microplastics-center" target="_blank" rel="noopener" class="btn btn--solid btn--sm">Center Site ↗</a>
-        </div>
+        <article class="story story--project">
+          <h3>Semi-Supervised Hyperspectral Object Detection Challenge</h3>
+          <div class="story__by">
+            <p>2022</p>
+            <ul>
+              <li><a href="http://www.1dddas.org/rit-hyperspectral-imagery-dataset/" target="_blank" rel="noopener">Dataset</a></li>
+              <li><a href="https://openaccess.thecvf.com/content/CVPR2022W/PBVS/papers/Rangnekar_Semi-Supervised_Hyperspectral_Object_Detection_Challenge_Results_-_PBVS_2022_CVPRW_2022_paper.pdf" target="_blank" rel="noopener">Challenge results (2022)</a></li>
+              <li><a href="https://www.mdpi.com/2313-433X/5/1/6" target="_blank" rel="noopener">Sensor paper (2019)</a></li>
+            </ul>
+          </div>
+          <div class="story__text">
+            <p>Semi-supervised learning has developed into a highly researched problem as it minimizes labeling costs while achieving performance comparable to fully labeled datasets. As part of the <a href="https://pbvs-workshop.github.io/index.html" target="_blank" rel="noopener">Perception Beyond the Visible Spectrum workshop</a> at <a href="https://openaccess.thecvf.com/CVPR2022" target="_blank" rel="noopener">CVPR 2022</a>, we organized a semi-supervised learning challenge with 10% labeled data across three moving object categories: vehicles, bus, and bike.</p>
+            <p>The dataset (RooftopHSI) is a hyperspectral vehicle detection dataset collected from the roof of the Chester F. Carlson building at RIT. The bounding boxes were labelled by Aneesh Rangnekar.</p>
+            <p class="fine">Thanks to the Air Force Office of Scientific Research for supporting this work through the DDDAS program.</p>
+          </div>
+        </article>
+
+        <article class="story story--project">
+          <h3>Simulated Hyperspectral Aerial Video Dataset</h3>
+          <div class="story__by">
+            <p>2016&ndash;Present</p>
+            <ul>
+              <li><a href="http://www.cv-foundation.org/openaccess/content_cvpr_2016_workshops/w29/html/Uzkent_Real-Time_Vehicle_Tracking_CVPR_2016_paper.html" target="_blank" rel="noopener">Vehicle tracking paper (2016)</a></li>
+              <li><a href="https://ieeexplore.ieee.org/document/7471414/" target="_blank" rel="noopener">Related tracking paper (2016)</a></li>
+            </ul>
+          </div>
+          <div class="story__text">
+            <p>DIRSIG simulated aerial video from a moving platform with moving vehicles.</p>
+            <p class="fine">If using this data, please cite: Uzkent, B., M.J. Hoffman, and A. Vodacek. 2016. Real-time Vehicle Tracking in Aerial Video using Hyperspectral Features. <em>CVPR Workshop: Moving Cameras Meet Video Surveillance</em>, June 2016.</p>
+            <p class="fine">Thanks to the Air Force Office of Scientific Research for supporting this work through the DDDAS program under grant FA9550-15-1-0093.</p>
+          </div>
+        </article>
+
+        <p class="section-links"><a class="more" href="pubs.html">All publications</a><a class="more" href="#main">Back to topics</a></p>
       </div>
-
-      <!-- ================= Data assimilation ================= -->
-      <div class="topic-head accent-purple" id="data-assimilation"><h2>Data assimilation</h2></div>
-
-      <div class="overview">
-        <div class="text">
-          <p>
-            I develop data-assimilation methods — techniques that optimally blend numerical models
-            with real observations to estimate and forecast a system's state. Their power is in
-            their generality: the same ensemble Kalman filtering framework carries across strikingly
-            different systems, from lakes and estuaries to the Martian atmosphere and the electrical
-            dynamics of the heart. The hydrodynamic estimates from this work also drive my group's
-            plastic-transport modeling.
-          </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-card__tag">2016&ndash;Present &nbsp;&middot;&nbsp; Hydrodynamics</div>
-        <h3>Great Lakes Circulation &amp; Transport</h3>
-        <p>High-resolution circulation modeling of the Great Lakes with FVCOM, combined with
-        ensemble data assimilation, to improve estimates of currents, thermal structure, and
-        transient features in Lake Erie and beyond. These circulation fields are what drive the
-        plastic-transport simulations above.</p>
-        <div class="actions">
-          <a href="https://www.sciencedirect.com/science/article/pii/S0380133026000468" target="_blank" rel="noopener" class="btn btn--sm">Paper ↗</a>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-card__tag">2016&ndash;Present &nbsp;&middot;&nbsp; Cardiac Electrophysiology</div>
-        <h3>Cardiac Electrical Dynamics</h3>
-        <p>In collaboration with cardiac modelers, I apply the same data-assimilation ideas to the
-        heart — reconstructing three-dimensional electrical wave dynamics, including the reentrant
-        waves that underlie dangerous arrhythmias, from limited surface measurements. It is a
-        striking case of methods built for weather and ocean forecasting transferring to an
-        entirely different physical system.</p>
-        <div class="actions">
-          <a href="https://doi.org/10.1063/1.4940238" target="_blank" rel="noopener" class="btn btn--sm">3D Reentrant Waves (2016) ↗</a>
-          <a href="http://doi.org/10.1098/rsta.2019.0388" target="_blank" rel="noopener" class="btn btn--sm">DA Sensitivity (2020) ↗</a>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-card__tag">2009&ndash;2013 &nbsp;&middot;&nbsp; Estuarine Forecasting</div>
-        <h3>Chesapeake Bay Forecasting</h3>
-        <p>I built an ensemble Kalman filter data-assimilation system for the Chesapeake Bay
-        operational forecast model, assimilating in situ and satellite observations — including
-        sea-surface temperature and salinity — to improve estimates of the estuary's circulation
-        and thermal structure.</p>
-        <div class="actions">
-          <a href="https://doi.org/10.1175/JTECH-D-11-00126.1" target="_blank" rel="noopener" class="btn btn--sm">Paper ↗</a>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-card__tag">2009&ndash;2019 &nbsp;&middot;&nbsp; Planetary DA</div>
-        <h3>Martian Atmosphere Reanalysis</h3>
-        <p>With collaborators, I applied ensemble Kalman filtering to spacecraft observations of the
-        Martian atmosphere to produce EMARS, a multi-year reanalysis of Mars weather, and to study
-        the atmospheric instabilities that drive it — demonstrating that terrestrial
-        data-assimilation methods extend to other planets.</p>
-        <div class="actions">
-          <a href="https://doi.org/10.1002/gdj3.77" target="_blank" rel="noopener" class="btn btn--sm">EMARS Paper ↗</a>
-        </div>
-      </div>
-
-      <!-- ================= Remote sensing ================= -->
-      <div class="topic-head accent-gold" id="remote-sensing"><h2>Remote sensing and hyperspectral tracking</h2></div>
-
-      <div class="overview">
-        <div class="text">
-          <p>
-            With collaborators in RIT's imaging science community, I work on hyperspectral remote
-            sensing — using the full spectral signature of every pixel to detect and track moving
-            vehicles from the air, even through occlusion or among near-identical look-alikes. We
-            have released open benchmark datasets, including AeroRIT, that are now widely used
-            across the hyperspectral imaging community.
-          </p>
-          <p class="key-papers">Key papers:
-            <a href="https://ieeexplore.ieee.org/document/9079478" target="_blank" rel="noopener">AeroRIT dataset (2020)</a> &nbsp;·&nbsp;
-            <a href="https://ieeexplore.ieee.org/document/7471414/" target="_blank" rel="noopener">hyperspectral vehicle tracking (2016)</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-card__tag">2020 &nbsp;&middot;&nbsp; Hyperspectral Imaging</div>
-        <h3>AeroRIT</h3>
-        <p>AeroRIT is a semantic segmentation dataset collected with a hyperspectral sensor over the Rochester Institute of Technology campus. The scene was captured from a Headwall Photonics Micro Hyperspec E-Series CMOS sensor at an altitude of approximately 5,000 feet (0.4m GSD). Semantic map pixels were labelled by Aneesh Rangnekar using individual hyperspectral signatures and geo-registered RGB images as references.</p>
-        <img src="aerorit-campus-1350.jpg" width="1350" height="670" loading="lazy" alt="AeroRIT hyperspectral scene of the Rochester Institute of Technology campus" style="max-width:min(675px,100%);height:auto;">
-        <p>If using results from this study, please cite: Rangnekar, A., Mokashi, N., Ientilucci, E. J., Kanan, C., &amp; Hoffman, M. J. (2020). AeroRIT: A New Scene for Hyperspectral Image Analysis. <em>IEEE Transactions on Geoscience and Remote Sensing</em>, 58(11), 8116–8124. doi:10.1109/TGRS.2020.2987199</p>
-        <p>Thanks to the Air Force Office of Scientific Research for supporting this work through the DDDAS program.</p>
-        <div class="actions">
-          <a href="https://github.com/aneesh3108/AeroRIT" target="_blank" rel="noopener" class="btn btn--solid btn--sm">Data ↗</a>
-          <a href="https://ieeexplore.ieee.org/document/9079478" target="_blank" rel="noopener" class="btn btn--sm">Paper ↗</a>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-card__tag">2022 &nbsp;&middot;&nbsp; Remote Sensing</div>
-        <h3>Semi-Supervised Hyperspectral Object Detection Challenge</h3>
-        <p>Semi-supervised learning has developed into a highly researched problem as it minimizes labeling costs while achieving performance comparable to fully labeled datasets. As part of the <a href="https://pbvs-workshop.github.io/index.html" target="_blank" rel="noopener">Perception Beyond the Visible Spectrum workshop</a> at <a href="https://cvpr2022.thecvf.com/" target="_blank" rel="noopener">CVPR 2022</a>, we organized a semi-supervised learning challenge with 10% labeled data across three moving object categories: vehicles, bus, and bike.</p>
-        <p>The dataset (RooftopHSI) is a hyperspectral vehicle detection dataset collected from the roof of the Chester F. Carlson building at RIT. The bounding boxes were labelled by Aneesh Rangnekar. A paper describing the sensor can be found <a href="https://www.mdpi.com/2313-433X/5/1/6/htm" target="_blank" rel="noopener">here</a>, and the challenge results paper <a href="https://openaccess.thecvf.com/content/CVPR2022W/PBVS/papers/Rangnekar_Semi-Supervised_Hyperspectral_Object_Detection_Challenge_Results_-_PBVS_2022_CVPRW_2022_paper.pdf" target="_blank" rel="noopener">here</a>.</p>
-        <p>Thanks to the Air Force Office of Scientific Research for supporting this work through the DDDAS program.</p>
-        <div class="actions">
-          <a href="http://www.1dddas.org/rit-hyperspectral-imagery-dataset/" target="_blank" rel="noopener" class="btn btn--solid btn--sm">Dataset ↗</a>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-card__tag">2016&ndash;Present &nbsp;&middot;&nbsp; Vehicle Tracking</div>
-        <h3>Simulated Hyperspectral Aerial Video Dataset</h3>
-        <p>DIRSIG simulated aerial video from a moving platform with moving vehicles. More information on the dataset and our work with it can be found <a href="http://www.cv-foundation.org/openaccess/content_cvpr_2016_workshops/w29/html/Uzkent_Real-Time_Vehicle_Tracking_CVPR_2016_paper.html" target="_blank" rel="noopener">here</a>.</p>
-        <p>If using this data, please cite: Uzkent, B., M.J. Hoffman, and A. Vodacek. 2016. Real-time Vehicle Tracking in Aerial Video using Hyperspectral Features. <em>CVPR Workshop: Moving Cameras Meet Video Surveillance</em>, June 2016.</p>
-        <p>Thanks to the Air Force Office of Scientific Research for supporting this work through the DDDAS program under grant FA9550-15-1-0093.</p>
-      </div>
-
-
-        </div>
+    </section>
   </main>
 
   <footer class="site-footer">
